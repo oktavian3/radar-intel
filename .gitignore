@@ -44,6 +44,15 @@ upload_to_notion.py
 wipe_and_upload.py
 _upload.py
 
+# Embedded git repos (breaking Vercel/CI)
+ai-learning-os/
+clave/
+cryptotamagotchi/
+finix-repo/
+skills/twitter-algorithm-optimizer/
+usekraft-app/
+web3-jobs-app/
+
 # Temp / generated
 _items.json
 manifest.json
