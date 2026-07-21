@@ -1,0 +1,30 @@
+{
+  "scan_id": "cron-d5068efd-2026-07-16",
+  "timestamp": "2026-07-16T09:07:00Z",
+  "timezone": "Asia/Jakarta",
+  "source": "X Search, Hacker News, The Verge",
+  "top_3": [
+    {
+      "rank": 1,
+      "hook": "Mira Murati Rilis Inkling — Model Open-Weight Pertama Thinking Machines Lab",
+      "source": "Thinking Machines Lab (The Verge, HN #1 dengan 955 poin)",
+      "indo_angle": "Model open-weight alternatif GPT/Claude. Buat developer AI di Indonesia yang males ribet sama API berbayar, ini opsi baru buat fine-tune lokal. Performa lumayan, nggak jago di satu hal tapi solid di semua bidang — cocok buat eksperimen dan learning.",
+      "relevance": "AI/tech - high"
+    },
+    {
+      "rank": 2,
+      "hook": "Ancaman Mogok Massal Mitra Dapur MBG Tanggal 17 Agustus",
+      "source": "X/Twitter — Media Indonesia, akun mitra dapur MBG",
+      "indo_angle": "Mitra dapur MBG ngancem mogok nasional dan gembok semua dapur 17 Agustus. Alasan: sering kena suspend sepihak pas ada kasus keracunan, padahal kendali operasional ada di SPPG. Ini isu panas karena menyangkut program unggulan presiden dan nasib anak sekolah. Konten opini, analisis, atau satire potensi tinggi.",
+      "relevance": "sosial/politik - high"
+    },
+    {
+      "rank": 3,
+      "hook": "AI Crypto Narrative Panas: Agentic Commerce & Goy Muzzle Goes Viral",
+      "source": "X/Twitter — RealAllinCrypto, CATonRH, TomLeeTracker",
+      "indo_angle": "AI agent narrative lagi naik — diprediksi jadi pasar $3-5T. Muzzle meme (5M+ views) jadi entry point baru buat retail. Tom Lee bilang crypto adalah cara manusia tetap kontrol pas AI agent punya duit. Angle buat audiens Indo: cara cari cuan di persimpangan AI + crypto tanpa jadi korban rug pull.",
+      "relevance": "crypto/AI - high"
+    }
+  ],
+  "notes": "Tavily API hit limit. Fallback: X search + HN + The Verge."
+}

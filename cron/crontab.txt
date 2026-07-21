@@ -1,0 +1,12 @@
+# Daily Content Briefing - Cron Setup
+# Server: Europe/Berlin (GMT+2) | Target: Asia/Jakarta (GMT+7)
+# Adjusted: -5 hours from Jakarta time
+
+# AI Brief - 07:00 Jakarta = 02:00 Server
+0 2 * * * cd /root/.openclaw/workspace && /usr/bin/node cron/briefing.js ai >> /tmp/briefing-ai.log 2>&1
+
+# Tech Brief - 08:30 Jakarta = 03:30 Server
+30 3 * * * cd /root/.openclaw/workspace && /usr/bin/node cron/briefing.js tech >> /tmp/briefing-tech.log 2>&1
+
+# Web3 Brief - 09:30 Jakarta = 04:30 Server
+30 4 * * * cd /root/.openclaw/workspace && /usr/bin/node cron/briefing.js web3 >> /tmp/briefing-web3.log 2>&1

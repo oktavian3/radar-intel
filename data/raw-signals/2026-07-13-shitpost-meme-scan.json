@@ -1,0 +1,145 @@
+{
+  "scan_type": "shitpost-meme-format",
+  "timestamp_utc": "2026-07-13T08:30:00Z",
+  "scan_date": "2026-07-13",
+  "source": "x_search",
+  "note": "Tavily API limit hit; used X search as fallback. Partial coverage but strong signal on active formats.",
+  "patterns": [
+    {
+      "id": "p1-wake-up-babe-reaction",
+      "text_structure": "\"Wake up babe, new reaction meme just dropped\" + static image",
+      "visual_structure": "Single clean image — funny face, edited photo, or absurd scene. No video needed.",
+      "emotion": "Amused disbelief, meta-awareness",
+      "target_identity": "Chronically online meme consumers",
+      "why_shared": "Feels like insider knowledge. Sharing = proving you're in the loop. Low-effort, high-recognition.",
+      "transformation_angle": "SATYAXBT can adapt this as \"Wake up babe, new AI tool just dropped\" with a screenshot of a new tool's landing page + deadpan reaction face. Or flip it: \"Wake up babe, old AI tool just broke\" for something relatable.",
+      "footage_keywords": "funny face closeup, absurd AI tool screenshot, deadpan stare into camera"
+    },
+    {
+      "id": "p2-pov-reaction-video",
+      "text_structure": "\"POV: [situation]\" + short reaction clip/GIF",
+      "visual_structure": "1-5 sec clip of exaggerated facial reaction, often looping.",
+      "emotion": "Secondhand embarrassment, disbelief, joy, frustration",
+      "target_identity": "Everyone — this is universal.",
+      "why_shared": "POV framing makes it personal. Viewer projects themselves into the scenario immediately.",
+      "transformation_angle": "\"POV: your ChatGPT conversation hits 200 messages and it still doesn't remember what you said in message 3\" + confused/exasperated reaction face. Or \"POV: you just found out the AI tool costs $99/month after spending 3 hours on a free trial.\"",
+      "footage_keywords": "confused person staring at phone, exasperated eye roll, shocked face, disappointed walk away"
+    },
+    {
+      "id": "p3-carousel-starter-pack",
+      "text_structure": "Title slide (\"X Starter Pack\") → 3-5 screenshot/conversation slides → punchline slide",
+      "visual_structure": "4-6 image carousel. Each slide = screenshot or captioned image. Swipeable mini-story.",
+      "emotion": "Recognition, nostalgia, roast",
+      "target_identity": "Anyone who identifies with a specific niche — crypto bros, AI builders, remote workers, etc.",
+      "why_shared": "Carousel format = higher engagement (swiping). Screenshot aesthetic = feels authentic. Story arc keeps people scrolling.",
+      "transformation_angle": "\"Indonesian AI Builder Starter Pack\" carousel: Slide 1 = title. Slide 2 = screenshot of ChatGPT tab at 2am. Slide 3 = screenshot of \"maaf Pak, deadline besok\" WhatsApp. Slide 4 = screenshot of expensive API bill. Slide 5 = \"masih semangat\" meme. Or \"SatyaXBT Content Creator Starter Pack\" as self-roast.",
+      "footage_keywords": "ChatGPT screenshot late night, expensive API billing page, WhatsApp deadline message, tired person at desk"
+    },
+    {
+      "id": "p4-serious-footage-absurd-caption",
+      "text_structure": "Serious/dramatic/cinematic footage + completely mismatched deadpan or cheerful caption",
+      "visual_structure": "High-quality or emotional video clip (sunset, crying, chaos, nature) with text overlay that contradicts the mood.",
+      "emotion": "Jarring contrast = instant laugh. The dissonance IS the joke.",
+      "target_identity": "Dark humor fans, anyone tired of sincerity online",
+      "why_shared": "The mismatch is surprising. It subverts expectations. Easy to consume, hard to forget.",
+      "transformation_angle": "Dramatic cinematic footage of a sunset over Jakarta → caption: \"Me waiting for my GPT-4 API credits to reset\". Or: Peaceful nature footage → \"Me after finally fixing a bug that took 6 hours\" (but the footage shows someone literally lying face-down on grass).",
+      "footage_keywords": "cinematic sunset timelapse, dramatic movie stare, person lying exhausted on grass, slow-motion nature"
+    },
+    {
+      "id": "p5-cheerful-footage-depressing-caption",
+      "text_structure": "Wholesome/cheerful footage + secretly depressing or existential text",
+      "visual_structure": "Happy family video, cute animals, celebration — anything that looks positive on surface.",
+      "emotion": "Laugh-cry sweet spot. Recognition of hidden pain wrapped in humor.",
+      "target_identity": "Millennials/Gen Z dealing with adulting, burnout, loneliness",
+      "why_shared": "It validates unspoken feelings. People share it because it articulates something they can't say directly.",
+      "transformation_angle": "Wholesome video of friends celebrating → \"POV: your friends all got promoted and you're still explaining what ChatGPT is to your parents\". Or: Cute animal video → \"Me pretending everything is fine while my portfolio is down 60%\".",
+      "footage_keywords": "friends celebrating at restaurant, cute puppy video, birthday party, wholesome family moment"
+    },
+    {
+      "id": "p6-silent-reaction-sequence",
+      "text_structure": "4-panel/clip sequence: Silent Stare → Laugh → Cry → Walking Away",
+      "visual_structure": "Short vertical video with 4 escalating emotional states, each 1-3 seconds. Often with \"Me processing...\" caption.",
+      "emotion": "Emotional whiplash = comedy. Rapid escalation from disbelief to breakdown to exit.",
+      "target_identity": "Anyone who's been in an absurd online situation, group chat chaos, or tech frustration",
+      "why_shared": "Relatable emotional arc. Everyone has experienced this sequence. Easy to apply to any topic.",
+      "transformation_angle": "\"Me processing that OpenAI just released another model I can't afford\" (stare → laugh → cry → walk away). Or: \"Me when someone says AI will replace all content creators\" (same sequence). Can also be done as text carousel with 4 screenshots of escalating reactions.",
+      "footage_keywords": "deadpan stare into camera, awkward laugh, exaggerated crying, dramatic exit door"
+    },
+    {
+      "id": "p7-carousel-reaction-trend",
+      "text_structure": "\"Twins at the Carousel\" meme — carousel slides + real-time reaction overlay",
+      "visual_structure": "Split-screen or overlay: left/top = swiping through meme carousel, right/bottom = face reacting. Audio sync with Kikuo track.",
+      "emotion": "Anticipation + surprise per slide. Builds tension like a reveal.",
+      "target_identity": "TikTok-native creators, meme connoisseurs",
+      "why_shared": "Multi-layered content (meme + reaction + audio) = high watch time. Carousel = swiping mechanic.",
+      "transformation_angle": "\"POV: me swiping through AI tool launches this week\" — each slide is a different tool, face reacts with increasing confusion/excitement. Or: \"My brain processing the latest crypto news\" with escalating slide reveals.",
+      "footage_keywords": "person swiping phone with reaction face, split screen reaction, green screen overlay, shocked expression"
+    },
+    {
+      "id": "p8-online-identity-existential",
+      "text_structure": "\"Am I the algorithm's favorite version of myself?\" or self-referential digital identity jokes",
+      "visual_structure": "Often text-heavy post, screenshot of own profile, or AI-generated version of self. Sometimes Wojak staring into phone.",
+      "emotion": "Existential dread wrapped in humor. Self-aware cringe.",
+      "target_identity": "Terminally online people, content creators, crypto/AI community",
+      "why_shared": "It articulates a feeling people have but rarely express. Meta-humor = bonding signal.",
+      "transformation_angle": "\"My followers know me as a crypto guy but my screen time report shows 80% TikTok\" — screenshot-based self-roast. Or: Side-by-side of SATYAXBT's online persona vs. real life at 2am scrolling Reddit. The self-aware angle works well for creator brands.",
+      "footage_keywords": "person staring at phone in dark room, screenshot of screen time report, AI-generated portrait, Wojak meme template"
+    }
+  ],
+  "ideas_for_satyaxbt": [
+    {
+      "idea_id": "i1",
+      "pattern_ref": "p3-carousel-starter-pack",
+      "title": "\"Indonesian AI Builder Starter Pack\" carousel",
+      "description": "6-slide self-roast carousel. Slide 1: title. Slide 2: ChatGPT tab at 2am. Slide 3: WhatsApp \"deadline besok\". Slide 4: API bill screenshot. Slide 5: exhausted selfie. Slide 6: \"besok lagi\" text. Hits the local audience perfectly.",
+      "platform": "X, Instagram",
+      "format": "Carousel (4-6 images)",
+      "effort": "Low — uses screenshots + Canva"
+    },
+    {
+      "idea_id": "i2",
+      "pattern_ref": "p4-serious-footage-absurd-caption",
+      "title": "Cinematic Jakarta footage + deadpan AI captions",
+      "description": "Take cinematic B-roll of Jakarta (sunsets, traffic, skyline) and overlay completely unrelated AI/crypto captions. \"Me waiting for my Solana transaction to confirm\" over peaceful sunset. The contrast is the joke.",
+      "platform": "TikTok, Reels",
+      "format": "Short video (15-30 sec)",
+      "effort": "Medium — needs stock footage or phone recording + text overlay"
+    },
+    {
+      "idea_id": "i3",
+      "pattern_ref": "p6-silent-reaction-sequence",
+      "title": "\"Me processing [AI news]\" 4-stage reaction",
+      "description": "Film 4 short clips: stare at phone → awkward laugh → dramatic cry → walk away from camera. Caption with any recent AI launch/price change/layoff news. Evergreen format — can be reused every time something wild drops.",
+      "platform": "TikTok, X",
+      "format": "Short video (15-20 sec) or 4-image carousel",
+      "effort": "Low — just phone camera + editing"
+    },
+    {
+      "idea_id": "i4",
+      "pattern_ref": "p5-cheerful-footage-depressing-caption",
+      "title": "Wholesome friend celebration video + crypto/AI pain caption",
+      "description": "Record or find footage of friends celebrating (birthday, promotion, dinner). Overlay: \"POV: your friends all got raises and you're still explaining NFTs to your family\". The wholesome/depressing contrast hits hard for the audience.",
+      "platform": "TikTok, X",
+      "format": "Short video (10-20 sec)",
+      "effort": "Low — can use existing phone footage or stock"
+    },
+    {
+      "idea_id": "i5",
+      "pattern_ref": "p8-online-identity-existential",
+      "title": "Self-roast: \"My online persona vs. my screen time report\"",
+      "description": "Screenshot your own screen time data. Side-by-side with your curated public profile. Caption: \"I teach people about productivity. My screen time is 7 hours.\" Pure self-aware humor that builds trust through vulnerability.",
+      "platform": "X, Instagram Stories",
+      "format": "Image post or carousel",
+      "effort": "Very low — just screenshots"
+    },
+    {
+      "idea_id": "i6",
+      "pattern_ref": "p7-carousel-reaction-trend",
+      "title": "\"Me swiping through AI launches this week\" carousel reaction",
+      "description": "Adapt the carousel-reaction format. Each slide is a different AI tool/feature launched. Film face reacting with increasing confusion. End on a blank slide: \"...and next week there'll be 5 more.\" Capitalizes on AI fatigue humor.",
+      "platform": "TikTok",
+      "format": "Reaction video with carousel overlay (30-45 sec)",
+      "effort": "Medium — needs multiple screenshots + reaction filming"
+    }
+  ]
+}

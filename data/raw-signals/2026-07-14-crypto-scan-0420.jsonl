@@ -1,0 +1,20 @@
+{
+  "scan_id": "crypto-scan-0420-20260714",
+  "timestamp": "2026-07-14T02:20:00Z",
+  "duration_minutes": 2,
+  "search_mode": "direct-web-fetch",
+  "search_limitations": "Tavily rate-limited (432), xAI spending limit (403). Used direct web_fetch on CoinDesk, Decrypt, Rekt News as fallback.",
+  "sources_checked": ["CoinDesk", "CryptoNews", "Cointelegraph", "Decrypt", "Rekt News", "DeFi Llama", "The Block"],
+  "new_signals_count": 0,
+  "new_signals": [],
+  "notes": "All major signals from the 00:20 UTC scan were already captured. This scan found no new TGEs, airdrops, testnets, security incidents, or regulation developments beyond existing coverage. Strategy's $466.7M equity raise last week confirmed (new detail vs 00:20 scan) but already tracked under 'Strategy pauses BTC buying' signal. CPI data today (Jul 14 20:30 WIB) remains the key binary catalyst for crypto. No signals reached urgent threshold (85+ with <6h shelf life). No Telegram delivery.",
+  "watchlist_updates": {
+    "cpi_jul_14": "TODAY 20:30 WIB — binary catalyst for BTC and risk assets",
+    "warsh_testimony": "Tomorrow — Fed tone sets July direction",
+    "genius_act_deadline": "5 days left (Jul 18)",
+    "grvt_tge": "Jul 21, airdrop registration closes Jul 17",
+    "jito_jtx": "Confirmed launching Jul 14",
+    "solana_alpenglow": "Testnet July",
+    "eth_glamsterdam": "Testing phase"
+  }
+}

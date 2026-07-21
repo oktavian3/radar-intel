@@ -1,0 +1,52 @@
+# Sensitive
+.env
+.env.*
+*.local
+**/credentials*
+**/api-key*
+**/*key*.json
+**/*secret*
+
+# OpenClaw system
+.openclaw/
+.agents/
+.clawhub/
+node_modules/
+package-lock.json
+package.json
+
+# Generated / binary
+media/
+crypto-logos/
+video-frames/
+video-frames2/
+*.zip
+*.tar.gz
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.ico
+*.log
+
+# Bot scripts (irrelevant to radar)
+vizo_*
+gen_wallets.*
+wallets_*
+skills-lock.json
+SKILLS.lock
+
+# Notion tools (one-time use)
+notion_*.py
+notion_*.log
+upload_to_notion.py
+wipe_and_upload.py
+_upload.py
+
+# Temp / generated
+_items.json
+manifest.json
+middleware.ts
+day1_preview.json
+fix_missing_days.py

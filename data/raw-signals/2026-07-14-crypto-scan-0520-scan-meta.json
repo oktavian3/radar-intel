@@ -1,0 +1,37 @@
+{
+  "scan_id": "crypto-scan-0520-20260714",
+  "timestamp": "2026-07-14T05:20:00Z",
+  "duration_minutes": 4,
+  "search_mode": "direct-web-fetch",
+  "search_limitations": "Tavily rate-limited (432), xAI spending limit (403), CoinGecko/DeFi Llama/GRVT Cloudflare blocked, Nitter503. Used direct web_fetch on CoinDesk (markets/policy/tech/business), Decrypt, CryptoNews (partial), Rekt News, The Block as fallback.",
+  "sources_checked": ["CoinDesk Markets", "CoinDesk Policy", "CoinDesk Tech", "CoinDesk Business", "Decrypt", "CryptoNews", "Rekt News", "The Block"],
+  "new_signals_count": 2,
+  "new_signals_summary": [
+    {
+      "id": "coindesk-20260714-solo-btc-miner-200k",
+      "title": "Solo BTC miner wins $200K with $150 Bitaxe device",
+      "viral_score": 75,
+      "content_fit_score": 85,
+      "category": "bitcoin"
+    },
+    {
+      "id": "coindesk-20260714-market-overview-pre-cpi",
+      "title": "BTC $62,691 pre-CPI positioning, rate hike 50%",
+      "viral_score": 65,
+      "content_fit_score": 75,
+      "category": "macro-crypto"
+    }
+  ],
+  "urgent_check": "No signals reached urgent threshold (85+ with <6h shelf life). CPI data due 20:30 WIB (15h away) is the biggest catalyst but shelf life >6h. No Telegram delivery.",
+  "watchlist_updates": {
+    "cpi_jul_14": "TODAY 20:30 WIB — 15 hours away. BTC $62,691. Headline CPI expected <4% YoY. Rate hike probability 50%. Binary catalyst.",
+    "warsh_testimony": "TODAY 21:00 WIB — First semiannual monetary policy report. ING: Warsh can hold pat even with hot data.",
+    "grvt_tge": "Jul 21 — 7 days. Airdrop registration closes Jul 17.",
+    "genius_act_deadline": "Jul 18 — 4 days.",
+    "clarity_act": "New draft expected this week. Democrats press conference this week. Critical week per White House.",
+    "uniswap_fee_switch": "Tracked from 0420b scan — Hayden Adams claim, medium confidence, CryptoNews secondary source. Monitor for official governance confirmation.",
+    "jito_jtx": "Confirmed Jul 14 launch — monitor for live status and volume data."
+  },
+  "deduplication_note": "Checked against all 85+ existing crypto signals from Jul 12-14. Solo BTC miner is genuinely new. Market overview is update to tracked CPI signal with live price data. All other stories (Uniswap fee switch, Binance futures, Robinhood Chain, Clarity Act, Bank of Thailand, Strategy, SBI Solana, Bolivia USDT, UK tokenization) already tracked in previous scans.",
+  "total_signals_today": "15+ in data/raw-signals/2026-07-14-crypto-scan*.jsonl"
+}

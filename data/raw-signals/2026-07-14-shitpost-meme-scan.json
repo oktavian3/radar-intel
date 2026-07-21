@@ -1,0 +1,190 @@
+{
+  "scan_timestamp": "2026-07-14T08:30Z",
+  "scan_type": "shitpost_meme_format",
+  "sources_checked": ["KnowYourMeme (trending, editorials, June 2026 poll)", "KnowYourMeme encyclopedia entries"],
+  "tool_limitation_notes": "Tavily search API and xAI search both rate-limited/credits exhausted. Reddit and 9gag blocked. Data sourced from KnowYourMeme primary source articles.",
+  "signals": [
+    {
+      "id": "sig-001",
+      "name": "Preparing For My Netflix Documentary",
+      "source": "KnowYourMeme editorial + encyclopedia, TikTok/Reels",
+      "first_seen": "2026-06-30 (viral explosion), origin 2026-06-16",
+      "status": "viral, still accelerating (July 2026)",
+      "text_structure": "\"Preparing for my Netflix documentary about [traumatic/absurd life event]\" — person sits in chair, practices interview pose, music \"On A Mission\" by Duomo plays",
+      "visual_structure": "Selfie video or third-person shot of person sitting down in a chair or random spot, mimicking Netflix documentary interview setup. Casual setting contrasts with dramatic framing.",
+      "emotion": "Self-deprecating humor, faux seriousness, dark comedy about personal trauma",
+      "target_identity": "People with messy group chats, toxic workplaces, embarrassing life stories — young adults 18-30",
+      "why_shared": "Everyone has a story that feels documentary-worthy. The format lets people laugh at their own disasters while performing faux gravitas. Very low barrier to entry (just sit in a chair).",
+      "transform_potential": "HIGH. Can be adapted to crypto/tech: \"Preparing for my Netflix documentary on how I survived that one rugpull\" / \"Preparing for the documentary about my altcoin portfolio\" / \"Preparing for the Netflix doc about working in Web3\". The dramatic pause + self-aware cringe is the core mechanic.",
+      "footage_keywords": "person sitting in chair interview, netflix documentary setup, dramatic interview pose, self-deprecating comedy"
+    },
+    {
+      "id": "sig-002",
+      "name": "Huss Valley (Daniel LaBelle Running Memes)",
+      "source": "KnowYourMeme editorial, TikTok",
+      "first_seen": "2026-07-01 (term origin), early July 2026 viral",
+      "status": "viral, new format",
+      "text_structure": "\"Why does he keep going back to Huss Valley\" / \"Don't visit Huss Valley\" — recontextualizing running/chase footage as warnings about a fictional dangerous place",
+      "visual_structure": "Daniel LaBelle comedy videos (frantic running from costumed characters) repackaged as horror/warning footage. The humor is in treating absurd chase comedy as genuine danger.",
+      "emotion": "Absurdist humor, community inside joke, escalating fiction",
+      "target_identity": "Gen Z TikTok users, niche meme communities, people who build shared fictional lore",
+      "why_shared": "The fictional worldbuilding is the hook — Huss Valley joins Ohio and Folk Valley as a running gag about cursed places. Running footage is universally funny and the recontextualization is easy to copy.",
+      "transform_potential": "MEDIUM. The \"cursed place\" format could work for crypto: \"Huss Valley but it's a token launch party\" / \"Don't visit Solana Valley\" — but the running footage dependency makes it harder to originalize. Better as inspiration for the \"recontextualize existing footage\" mechanic.",
+      "footage_keywords": "person running frantically, costumed character chase, someone fleeing, slapstick running"
+    },
+    {
+      "id": "sig-003",
+      "name": "Alicent Hightower Side Eye / Poot Hightower",
+      "source": "KnowYourMeme editorial, Reddit r/freefolk, TikTok green-screen",
+      "first_seen": "2026-07-06, HOTD S3E3 aired July 5",
+      "status": "viral, peaked fast, may cool quickly",
+      "text_structure": "Reaction image/meme face with no text needed — the distorted screenshot carries the emotion. When captioned: relatable \"when you see X\" format.",
+      "visual_structure": "Distorted/squished face screenshot from TV show, enlarged eyes and forehead. Also available as green-screen template for compositing into everyday scenarios.",
+      "emotion": "Confusion, disbelief, awkward realization, secondhand embarrassment",
+      "target_identity": "HOTD fans, general meme audience, people who make face reactions",
+      "why_shared": "The face is instantly relatable. The distortion makes it funnier than the original. Green-screen version enables remix culture.",
+      "transform_potential": "LOW for original content — too tied to HOTD. But the MECHANIC (screenshot a dramatic facial expression from any show → distort → caption for universal relatability) is reusable. Watch for similar moments in other shows.",
+      "footage_keywords": "confused facial expression, side eye reaction, awkward face screenshot, distorted meme face"
+    },
+    {
+      "id": "sig-004",
+      "name": "Du Bist Gut Genug (Meme Song of the Summer)",
+      "source": "KnowYourMeme June 2026 Meme of the Month poll winner (16.5% votes)",
+      "first_seen": "Late May 2026, exploded June 2026",
+      "status": "PEAK — meme song of the summer, still remixing",
+      "text_structure": "No text template — audio-driven. The falsetto \"Du bist gut genug\" (You are good enough) becomes ironic/earnest depending on pairing.",
+      "visual_structure": "Remixes, speed-ups, Cleveland Jr. singing edits, brainrot meme compilations. Visuals are secondary to the audio hook.",
+      "emotion": "Ironic wholesomeness, self-deprecation, brainrot energy — the sincerity/irony ambiguity is the appeal",
+      "target_identity": "Meme-literate Gen Z, people who consume brainrot content, German song discoverers",
+      "why_shared": "The falsetto is absurdly catchy. Pairing it with Cleveland Jr. (a character nobody takes seriously) creates perfect ironic wholesomeness. People want to feel something sincere while acknowledging it's ridiculous.",
+      "transform_potential": "MEDIUM. Can be used as background audio for SATYAXBT content about self-improvement in crypto/AI. The \"you are good enough\" hook works for imposter syndrome content. But don't chase the audio trend directly — capture the PATTERN: ironic sincerity as engagement driver.",
+      "footage_keywords": "falsetto singing, wholesome ironic meme, brainrot remix, catchy song edit"
+    },
+    {
+      "id": "sig-005",
+      "name": "Kane Parsons \"He Is 20 Years Old\"",
+      "source": "KnowYourMeme June 2026 poll runner-up (13% votes)",
+      "first_seen": "Mid-June 2026",
+      "status": "Viral, may be cooling",
+      "text_structure": "\"He is 20 years old\" as a punchline — edited headshots with absurd captions about the director's age. The repetition of an obvious fact becomes the joke.",
+      "visual_structure": "Headshot edited against Backrooms-yellow backdrop in increasingly bizarre ways. Photo manipulation as escalation.",
+      "emotion": "Media fatigue humor, absurd escalation, collective annoyance turned funny",
+      "target_identity": "Movie fans, media criticism crowd, people annoyed by repetitive news cycles",
+      "why_shared": "Everyone was tired of hearing about his age. The meme turns shared annoyance into collective comedy. The escalation (bizarre edits) keeps it fresh.",
+      "transform_potential": "MEDIUM. The pattern (\"repetitive media fact → collective annoyance → absurdist meme escalation\") applies to crypto: \"Bitcoin is above $100K\" repeated endlessly → meme escalation. Or: \"Another AI startup raised $50M\" → same format. The mechanic of turning media fatigue into comedy is reusable.",
+      "footage_keywords": "repeated news headline, media fatigue, absurd photo edit, escalation meme"
+    },
+    {
+      "id": "sig-006",
+      "name": "Drooling Cat / Crowd of Drooling Cats",
+      "source": "KnowYourMeme June 2026 poll 3rd place (6% votes)",
+      "first_seen": "February 2026, peaked June 2026",
+      "status": "Steady, meme-worthy reaction image",
+      "text_structure": "No text needed — reaction image of a low-res cat with a blank, dumbfounded drooling stare. Sometimes captioned with mundane things that elicit this exact reaction.",
+      "visual_structure": "Low-res cat photo(s), sometimes multiplied into a crowd. The low quality IS the aesthetic. Also redrawn as sushi, aliens, etc.",
+      "emotion": "Blank staring, dumbfounded absorption, \"brain turned off\" energy",
+      "target_identity": "People who doomscroll, cat meme lovers, anyone who zones out during mundane moments",
+      "why_shared": "The face perfectly captures the feeling of watching something mindless. The crowd version amplifies the effect — everyone is equally zoned out.",
+      "transform_potential": "MEDIUM. The \"crowd of identical blank stares\" could be used for crypto commentary: crowd of drooling cats watching a candle chart / crowd staring at a token price. The low-res aesthetic is inherently anti-corporate and meme-native.",
+      "footage_keywords": "blank stare cat, drooling animal, low quality meme, dumbfounded expression, crowd of cats"
+    },
+    {
+      "id": "sig-007",
+      "name": "Jax, Look, I Know We Don't Get Along, But...",
+      "source": "KnowYourMeme June 2026 poll tied 4th (6% votes), from Amazing Digital Circus",
+      "first_seen": "Late June 2026",
+      "status": "Active, exploitable format",
+      "text_structure": "Phrasal template: \"[Character], look, I know we don't get along, but [mundane or trivially important information]\" — the format's power is in the contrast between the dramatic setup and the anticlimactic information.",
+      "visual_structure": "Character edit from the show, presented as someone reluctantly sharing crucial info. Exploitable template format.",
+      "emotion": "Reluctant honesty, forced collaboration, dramatic-anticlimactic contrast",
+      "target_identity": "Animation fans, anyone who has to work with someone they dislike",
+      "why_shared": "Universally relatable: we all have to share info with people we don't click with. The dramatic framing makes mundane info funny.",
+      "transform_potential": "HIGH. Perfect for crypto/AI: \"Look, I know we don't get along, but [your altcoin just did something insane]\" / \"Look, I know we don't get along, but [this AI tool actually works]\". The reluctant-information-sharer angle is very usable for honest takes.",
+      "footage_keywords": "reluctant conversation, dramatic info delivery, character dialogue, awkward honesty"
+    },
+    {
+      "id": "sig-008",
+      "name": "Hiplet (Body discourse trolling)",
+      "source": "KnowYourMeme encyclopedia, TikTok",
+      "first_seen": "2026-06-16 (term coined), peaked late June 2026",
+      "status": "Viral but controversial, cultural discourse format",
+      "text_structure": "Troll takes on body standards using invented terminology. The pattern: create a body-shaming term → community reacts → discourse becomes content → women reclaim/mock the term.",
+      "visual_structure": "Selfie videos, reaction videos, commentary videos. Text overlays with the invented terms. The video is the person reacting to the term.",
+      "emotion": "Outrage, humor, reclamation, gender war energy",
+      "target_identity": "Young women, body-positive communities, people engaged in gender discourse",
+      "why_shared": "It touches a nerve about body standards while being absurd enough to be funny. The troll→reaction→discourse cycle generates endless content.",
+      "transform_potential": "LOW directly. But the PATTERN of \"invent absurd terminology → trigger discourse → become content\" is relevant to crypto Twitter where new slang constantly emerges. Watch for similar body-standard-adjacent trolling formats.",
+      "footage_keywords": "body standard reaction, trolling video, discourse commentary, selfie reaction"
+    },
+    {
+      "id": "sig-009",
+      "name": "Julius Mondragon \"Computah\" Videos",
+      "source": "KnowYourMeme Episodes, TikTok",
+      "first_seen": "Recent (July 2026)",
+      "status": "Emerging, featured in KYM interview",
+      "text_structure": "Tech tutorial format with mispronunciation as charm — \"computah\" instead of \"computer\". The humor is in earnest tech help delivered with intentional/unintentional accent.",
+      "visual_structure": "Screen recording or camera-facing tech tutorial, casual setup, low production value is part of the appeal.",
+      "emotion": "Earnest helpfulness + intentional humor, anti-elitist tech culture",
+      "target_identity": "People who find tech tutorials intimidating, anti-gatekeeping audience",
+      "why_shared": "Makes tech feel approachable. The mispronunciation signals \"I'm not a tech bro\" while still being knowledgeable. Low barrier to entry for creators.",
+      "transform_potential": "HIGH for SATYAXBT. The pattern of \"earnest tech help with personality/quirk\" is exactly the anti-corporate AI content that works. Can adapt: \"Tutorial AI tapi santai\" / casual Indonesian tech walkthroughs with humor. The anti-elitist angle fits SATYAXBT positioning.",
+      "footage_keywords": "casual tech tutorial, screen recording, informal computer help, personality-driven content"
+    },
+    {
+      "id": "sig-010",
+      "name": "SpongeBob Incidental 49A Fish (Real Estate Stan Edits)",
+      "source": "KnowYourMeme Episodes",
+      "first_seen": "July 2026 (3 days ago)",
+      "status": "Emerging, niche but growing",
+      "text_structure": "Obscure SpongeBob background character gets stan edits and fan art. The humor is in treating a forgettable background fish as a beloved character.",
+      "visual_structure": "Fan art, edits, and animations of the background fish character in various scenarios. Low-effort drawings become high-engagement posts.",
+      "emotion": "Ironic fandom, nostalgia, anti-mainstream character choice",
+      "target_identity": "SpongeBob fans, people who appreciate obscure references, ironic stan culture",
+      "why_shared": "Choosing the most obscure character possible and treating them like a main character is inherently funny. It signals insider knowledge.",
+      "transform_potential": "LOW directly. But the pattern of \"elevate the obscure/overlooked to star status\" works for crypto: spotlight an obscure tool, an underrated altcoin, a forgotten protocol. The anti-mainstream character choice signals depth.",
+      "footage_keywords": "obscure character fan art, background character spotlight, ironic fandom, low-effort high-engagement"
+    }
+  ],
+  "meta_patterns": [
+    {
+      "pattern": "Faux Documentary Self-Insert",
+      "description": "People pretending their life is a documentary. Low production, high relatability. The dramatic framing of mundane disasters.",
+      "applicability": "SATYAXBT can use this for crypto/AI stories: \"Preparing for my Netflix doc on surviving the 2026 altcoin crash\""
+    },
+    {
+      "pattern": "Ironic Sincerity",
+      "description": "Sincere messages delivered through absurd or ironic packaging. The Du Bist Gut Genug pattern: genuine sentiment + ridiculous context = viral.",
+      "applicability": "Self-improvement content for crypto/AI audiences delivered through meme packaging"
+    },
+    {
+      "pattern": "Reluctant Information Sharer",
+      "description": "Someone who doesn't want to help but has crucial info. The dramatic-anticlimactic contrast.",
+      "applicability": "Honest takes about tools/protocols delivered through the \"I don't like you but...\" format"
+    },
+    {
+      "pattern": "Media Fatigue Escalation",
+      "description": "Taking a repeated media talking point and escalating it to absurdity.",
+      "applicability": "Crypto news cycle commentary: \"Another ETF approved\" × 100 → escalation meme"
+    },
+    {
+      "pattern": "Earnest Help With Personality",
+      "description": "Low-production tech/AI tutorials where the personality is the draw, not the production value.",
+      "applicability": "Direct SATYAXBT content format: casual Indonesian AI/crypto walkthroughs with humor"
+    },
+    {
+      "pattern": "Recontextualized Footage",
+      "description": "Taking existing footage and reframing it as something completely different (Huss Valley pattern).",
+      "applicability": "Taking existing crypto/tech footage and adding absurd narrative context"
+    },
+    {
+      "pattern": "Crowd of Blank Stares",
+      "description": "Multiplying a single reaction face into a crowd for amplified effect. Low-res aesthetic is intentional.",
+      "applicability": "Reaction content: crowd of identical faces watching a crypto chart / AI demo"
+    },
+    {
+      "pattern": "Invented Terminology Triggering Discourse",
+      "description": "Create a term → community reacts → reactions become content → cycle repeats.",
+      "applicability": "Crypto Twitter slang creation and discourse cycles"
+    }
+  ]
+}

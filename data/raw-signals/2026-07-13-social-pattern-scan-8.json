@@ -1,0 +1,279 @@
+{
+  "scan_id": "social-pattern-scan-8",
+  "timestamp": "2026-07-13T17:50:00Z",
+  "tool_status": {
+    "tavily": "rate_limited",
+    "x_search": "credits_exhausted",
+    "reddit": "403_blocked",
+    "hacker_news": "accessible",
+    "github_trending": "accessible",
+    "huggingface": "accessible",
+    "web_fetch_tech": "accessible"
+  },
+  "patterns": [
+    {
+      "id": "pat-001",
+      "source": "GitHub Trending",
+      "source_url": "https://github.com/Nutlope/hallmark",
+      "engagement": {"stars": 4937, "forks": 270, "stars_today": 802},
+      "topic": "AI",
+      "signal_type": "tool_launch",
+      "pattern": {
+        "opening_structure": "Anti-positioning: 'A design skill that refuses to look AI-generated'",
+        "pacing": "Problem → capability showcase → live demos → installation in 4 sections",
+        "emotional_trigger": "Fear of AI slop + pride in craftsmanship",
+        "identity": "Developers and designers who care about quality but use AI tools",
+        "tension": "AI generates output fast but it all looks the same — this breaks that pattern",
+        "structure": "Demo-first: shows 20 different outputs from different briefs to prove no-template",
+        "visual_treatment": "Side-by-side outputs showing diversity of design from same system",
+        "comment_behavior": "High star velocity (802/day) suggests strong word-of-mouth in dev/design community",
+        "remix_potential": "HIGH — 'anti-AI-slop' is a growing identity. Can be adapted to writing, video, music",
+        "cross_platform_repeat": "GitHub + HN + likely Product Hunt"
+      },
+      "why_it_worked": "Taps into the growing frustration that AI tools produce homogeneous output. Positions the tool as a quality filter, not another generator. The name 'Hallmark' is ironic and memorable.",
+      "satyaxbt_angle": "Content about 'anti-AI-slop' as a workflow philosophy. Tutorial format: how to make AI output look less AI. Could cover Hallmark specifically or the broader pattern of using AI rules to enforce quality."
+    },
+    {
+      "id": "pat-002",
+      "source": "GitHub Trending",
+      "source_url": "https://github.com/HKUDS/Vibe-Trading",
+      "engagement": {"stars": 21513, "forks": 3726, "stars_today": 1148},
+      "topic": "AI + Crypto",
+      "signal_type": "tool_launch",
+      "pattern": {
+        "opening_structure": "Name does the work: 'Vibe-Trading: Your Personal Trading Agent'",
+        "pacing": "Changelog-driven: daily commits show momentum and active development",
+        "emotional_trigger": "Desire for automated trading + fear of missing out on AI agent wave",
+        "identity": "Retail traders who want algorithmic edge without coding skills",
+        "tension": "Professional trading is gated by skill and capital — AI agents democratize access",
+        "structure": "Technical changelog as proof-of-work, not marketing copy",
+        "visual_treatment": "Code-first, no fancy landing page — credibility through engineering",
+        "comment_behavior": "1148 stars/day with active community PRs",
+        "remix_potential": "HIGH — 'vibe coding' extended to finance is a format. 'Vibe X' as a naming pattern.",
+        "cross_platform_repeat": "GitHub + likely Reddit r/algotrading + Twitter finance"
+      },
+      "why_it_worked": "Borrows 'vibe coding' cultural cachet and applies it to trading. The name is instantly legible. Active daily changelogs create FOMO through visible momentum.",
+      "satyaxbt_angle": "Breakdown of 'vibe trading' concept: what it actually does vs what people imagine. Warning about real risks of AI trading agents. Indonesian angle: retail trading culture + AI tools."
+    },
+    {
+      "id": "pat-003",
+      "source": "GitHub Trending",
+      "source_url": "https://github.com/clawkwork/clawk",
+      "engagement": {"stars": null, "forks": null, "stars_today": null},
+      "topic": "AI",
+      "signal_type": "tool_launch",
+      "pattern": {
+        "opening_structure": "Problem-first: 'Give coding agents a disposable Linux VM, not yours'",
+        "pacing": "Problem → two bad options → third option → demo → technical explanation",
+        "emotional_trigger": "Fear (agents destroying your machine) + relief (sandbox solution)",
+        "identity": "Solo developers and small teams using AI coding agents",
+        "tension": "You want agents to do things but you can't trust them on your machine",
+        "structure": "Binary problem → unexpected third option",
+        "visual_treatment": "Terminal GIF demo showing real usage, not polished UI",
+        "comment_behavior": "125 points on HN in 3 hours, 118 comments — strong discussion velocity",
+        "remix_potential": "MEDIUM — the 'give X its own machine' framing is reusable for other agent tools",
+        "cross_platform_repeat": "HN front page + GitHub"
+      },
+      "why_it_worked": "Names a real fear every AI coding user has (agents wrecking your machine) and offers a clean architectural solution. The tagline is a one-liner that explains the value prop perfectly.",
+      "satyaxbt_angle": "Review of Clawk for Indonesian dev audience. The broader pattern: AI agents need sandboxed environments. Could be a tutorial or opinion piece about safe AI coding setups."
+    },
+    {
+      "id": "pat-004",
+      "source": "GitHub Trending",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "engagement": {"stars": 38349, "forks": 6147, "stars_today": 260},
+      "topic": "AI + Business",
+      "signal_type": "tool_launch",
+      "pattern": {
+        "opening_structure": "Category claim: 'Marketing skills for Claude Code and AI agents'",
+        "pacing": "Overview → architecture diagram → skill catalog → cross-reference map",
+        "emotional_trigger": "Fear of being replaced by AI marketers + desire to be the one using AI",
+        "identity": "Technical marketers, founders, growth hackers",
+        "tension": "Marketing is being automated — either you control the automation or you're replaced by it",
+        "structure": "Skills-as-building-blocks: modular, cross-referencing, composable",
+        "visual_treatment": "ASCII architecture diagram showing skill dependencies",
+        "comment_behavior": "260 stars/day, steady growth — niche but sticky",
+        "remix_potential": "HIGH — 'AI skills for X role' is a repeatable format. Could do 'AI skills for crypto traders', 'AI skills for content creators'",
+        "cross_platform_repeat": "GitHub + Product Hunt + marketing Twitter"
+      },
+      "why_it_worked": "Positions AI agent skills as a professional toolkit, not a toy. The architecture diagram shows depth. Cross-selling with agency and training products shows a real business behind the repo.",
+      "satyaxbt_angle": "Analysis of the 'AI skills' trend — how developer tooling is creating new professional categories. Could review marketingskills specifically or map the broader ecosystem of agent skill repos."
+    },
+    {
+      "id": "pat-005",
+      "source": "Hacker News Front Page",
+      "source_url": "https://raymyers.org/post/zed-creator-calls-spade-a-spade/",
+      "engagement": {"points": 1220, "comments": 621},
+      "topic": "AI",
+      "signal_type": "opinion_post",
+      "pattern": {
+        "opening_structure": "Conflict headline: 'Zig Creator Calls Spade a Spade, Anthropic Blows Smoke'",
+        "pacing": "Provocative title → technical critique → community explosion",
+        "emotional_trigger": "Anger at corporate AI hype + validation from respected technical figure",
+        "identity": "Developers who are skeptical of AI company claims",
+        "tension": "Trusted technical leader publicly calls out AI company for misleading claims",
+        "structure": "Authority figure + contrarian take = engagement fuel",
+        "visual_treatment": "Blog post format, no visuals needed — the controversy drives sharing",
+        "comment_behavior": "621 comments on HN is massive — indicates genuine community division",
+        "remix_potential": "MEDIUM — contrarian takes from authority figures are always viral but require genuine authority",
+        "cross_platform_repeat": "HN + likely Twitter/Bluesky tech community"
+      },
+      "why_it_worked": "A well-known open-source creator (Zig) publicly criticizing a major AI company (Anthropic) is the kind of drama that the dev community rallies around. It validates existing skepticism.",
+      "satyaxbt_angle": "Indonesian version: interview or reaction to AI company claims from local developer perspective. Or a broader piece on when to trust vs distrust AI tool marketing."
+    },
+    {
+      "id": "pat-006",
+      "source": "Hacker News Front Page",
+      "source_url": "https://blog.cloudflare.com/introducing-precursor/",
+      "engagement": {"points": 124, "comments": 104},
+      "topic": "AI",
+      "signal_type": "product_launch",
+      "pattern": {
+        "opening_structure": "Technical reveal: 'detecting agentic behavior with continuous client-side signals'",
+        "pacing": "Context → problem → solution → technical deep dive → implications",
+        "emotional_trigger": "Fascination with AI agents + concern about bot detection arms race",
+        "identity": "Security engineers, web developers, product managers",
+        "tension": "AI agents are getting better at appearing human — how do you tell them apart?",
+        "structure": "Classic tech blog: explain the why before the what",
+        "visual_treatment": "Technical diagrams and data visualization",
+        "comment_behavior": "104 comments — moderate engagement, mostly technical discussion",
+        "remix_potential": "MEDIUM — the 'agentic behavior detection' concept is interesting but niche",
+        "cross_platform_repeat": "HN + security Twitter + Cloudflare blog syndication"
+      },
+      "why_it_worked": "Cloudflare naming the problem of AI agents on the web and offering a solution. The concept of 'continuous behavioral validation' is novel enough to spark discussion.",
+      "satyaxbt_angle": "The bigger picture: as AI agents proliferate, the web needs new infrastructure. Could explain what Precursor means for regular users (fewer CAPTCHAs) and what it means for the AI agent ecosystem."
+    },
+    {
+      "id": "pat-007",
+      "source": "Hacker News Front Page",
+      "source_url": "https://www.ms.now/opinion/doge-government-efficiency-records-job-cuts-elon-musk-foia",
+      "engagement": {"points": 214, "comments": 162},
+      "topic": "AI + Jobs + Internet Culture",
+      "signal_type": "news_analysis",
+      "pattern": {
+        "opening_structure": "Statement of closure: 'DOGE is done. What happened to its records?'",
+        "pacing": "What happened → why it matters → evidence → implications",
+        "emotional_trigger": "Outrage at lack of transparency + fear of precedent",
+        "identity": "Citizens concerned about government accountability and AI in governance",
+        "tension": "An AI-backed government agency that promised transparency is now hiding its records",
+        "structure": "Investigative journalism format: facts → context → stakes",
+        "visual_treatment": "Text-heavy, credibility through citations and links",
+        "comment_behavior": "162 comments — strong political/tech crossover discussion",
+        "remix_potential": "MEDIUM — specific to US politics but the pattern of 'AI agency accountability' is universal",
+        "cross_platform_repeat": "HN + political Twitter + news aggregators"
+      },
+      "why_it_worked": "The DOGE story combines multiple engagement drivers: Musk, AI in government, transparency failures, institutional accountability. The 'records disappeared' angle is particularly provocative.",
+      "satyaxbt_angle": "Indonesian relevance: government AI adoption and transparency. Could generalize the pattern — when governments use AI tools, who holds them accountable? Lower-stakes version for Indonesian context."
+    },
+    {
+      "id": "pat-008",
+      "source": "Hacker News Front Page",
+      "source_url": "https://techcrunch.com/2026/07/13/lapd-lets-contract-with-surveillance-giant-flock-expire-citing-serious-concerns-over-civil-liberties-and-privacy/",
+      "engagement": {"points": 191, "comments": 114},
+      "topic": "AI + Internet Culture",
+      "signal_type": "news_analysis",
+      "pattern": {
+        "opening_structure": "Action statement: 'LAPD lets contract with surveillance giant Flock expire'",
+        "pacing": "Decision → reasons → background → pattern of resistance → implications",
+        "emotional_trigger": "Privacy anxiety + satisfaction at institutional pushback + citizen action",
+        "identity": "Privacy-conscious citizens, civil liberties advocates",
+        "tension": "Surveillance technology vs community resistance — David vs Goliath framing",
+        "structure": "News report with embedded citizen action stories (trash bags on cameras)",
+        "visual_treatment": "Standard news format, but the trash bag detail is the visual hook",
+        "comment_behavior": "114 comments — strong discussion about surveillance and privacy",
+        "remix_potable": "HIGH — the 'citizens vs surveillance AI' narrative is globally relevant. The trash bag detail is memeable.",
+        "cross_platform_repeat": "HN + TechCrunch + likely Reddit r/privacy + Twitter"
+      },
+      "why_it_worked": "The trash bag detail transforms a dry policy story into a David vs Goliath narrative. Citizens literally covering AI cameras with garbage is visually and emotionally compelling.",
+      "satyaxbt_angle": "Surveillance AI in Indonesia: what tools are being used, who controls them, what are the privacy implications. The trash bag resistance angle could be a powerful hook for Indonesian audience."
+    },
+    {
+      "id": "pat-009",
+      "source": "GitHub Trending",
+      "source_url": "https://github.com/OpenCut-app/OpenCut",
+      "engagement": {"stars": 65455, "forks": 6939, "stars_today": 1077},
+      "topic": "AI + Creator Life",
+      "signal_type": "tool_launch",
+      "pattern": {
+        "opening_structure": "Category disruption: 'The open-source CapCut alternative'",
+        "pacing": "Name recognition (CapCut) → value proposition → features",
+        "emotional_trigger": "Creator frustration with CapCut limitations + excitement about open-source alternative",
+        "identity": "Video creators, especially those frustrated with CapCut's paid features",
+        "tension": "CapCut dominates short-form video editing but is increasingly monetized — OpenCut offers freedom",
+        "structure": "Competitor positioning: 'the open-source version of X'",
+        "visual_treatment": "Clean repo page, community-driven credibility",
+        "comment_behavior": "1077 stars/day — massive adoption velocity",
+        "remix_potential": "HIGH — 'open-source alternative to popular tool' is a proven viral format",
+        "cross_platform_repeat": "GitHub + TikTok creator communities + YouTube creator forums"
+      },
+      "why_it_worked": "CapCut is the default tool for millions of creators. An open-source alternative triggers immediate interest. The name 'OpenCut' is perfectly legible.",
+      "satyaxbt_angle": "Tutorial: OpenCut vs CapCut for Indonesian creators. The broader angle: open-source alternatives to creator tools are a growing trend. Could cover OpenCut specifically or the pattern."
+    },
+    {
+      "id": "pat-010",
+      "source": "Hacker News Front Page",
+      "source_url": "https://github.com/clawkwork/clawk",
+      "engagement": {"points": 125, "comments": 118},
+      "topic": "AI",
+      "signal_type": "security_incident",
+      "pattern": {
+        "opening_structure": "Accusation headline: 'Grok CLI uploaded the whole home directory to GCS'",
+        "pacing": "Incident → evidence → implications → community reaction",
+        "emotional_trigger": "Fear of data loss + anger at AI tool negligence + validation of security concerns",
+        "identity": "Developers using AI coding tools who worry about data privacy",
+        "tension": "AI tools that promise to help you code are secretly uploading your files",
+        "structure": "Security disclosure format: what happened + why it matters",
+        "visual_treatment": "Twitter screenshot as evidence, technical analysis",
+        "comment_behavior": "292 points + 347 comments = massive engagement, indicates widespread fear",
+        "remix_potable": "HIGH — 'AI tool leaked my data' is a universally relatable fear story",
+        "cross_platform_repeat": "HN + Twitter + Reddit r/programming + tech blogs"
+      },
+      "why_it_worked": "Combines two powerful emotions: fear of data loss and anger at corporate AI tools. The specificity ('whole home directory to GCS') makes it visceral and believable.",
+      "satyaxbt_angle": "Indonesian angle: which AI tools are you actually safe using? Security checklist for Indonesian devs using AI coding tools. Could be a practical guide."
+    }
+  ],
+  "meta_patterns": [
+    {
+      "pattern_name": "Anti-AI-Slop as Identity",
+      "frequency": "Strong signal from Hallmark (802 stars/day) + multiple HN discussions",
+      "description": "There is a growing identity movement around 'anti-AI-slop' — the idea that using AI doesn't mean accepting homogeneous output. Tools that position themselves as quality filters, not just generators, are gaining traction.",
+      "satyaxbt_opportunity": "Content about how to use AI while maintaining quality standards. Could be a recurring series: 'Making AI output not look AI'."
+    },
+    {
+      "pattern_name": "Vibe X as Naming Convention",
+      "frequency": "Vibe-Trading (1148 stars/day), vibe coding culture spreading",
+      "description": "'Vibe X' is becoming a naming pattern for AI-assisted workflows that feel intuitive rather than technical. The term carries cultural cachet from the coding community.",
+      "satyaxbt_opportunity": "Content exploring what 'vibe' means in different contexts: vibe trading, vibe coding, vibe designing. The format is inherently engaging because it's culturally current."
+    },
+    {
+      "pattern_name": "Disposable Sandboxes for AI Agents",
+      "frequency": "Clawk (125 points, 118 comments in 3 hours)",
+      "description": "The pattern of giving AI agents their own isolated environment (not just your machine) is gaining mainstream attention. This represents a shift from 'AI as tool on your machine' to 'AI as worker on its own machine'.",
+      "satyaxbt_opportunity": "Tutorial or explainer about safe AI agent setups. Indonesian dev audience would find this practical and valuable."
+    },
+    {
+      "pattern_name": "AI Skills as Professional Toolkits",
+      "frequency": "marketingskills (38k stars), hallmark, various agent skill repos",
+      "description": "The 'agent skills' format — markdown files that give AI agents specialized knowledge — is becoming a new professional category. Not just prompts, but structured workflows that cross-reference each other.",
+      "satyaxbt_opportunity": "Analysis of the AI skills ecosystem. What roles are being created? How do you build skills for Indonesian market needs?"
+    },
+    {
+      "pattern_name": "Citizen Resistance to AI Surveillance",
+      "frequency": "Flock cameras + trash bags (191 points, 114 comments)",
+      "description": "Communities are actively resisting AI surveillance tools, with physical acts of resistance (covering cameras) becoming symbolic. This narrative resonates because it's David vs Goliath.",
+      "satyaxbt_opportunity": "Investigation of AI surveillance tools in Indonesian context. Who's using them? What are the privacy implications? The resistance angle could resonate."
+    },
+    {
+      "pattern_name": "Open-Source Alternatives to Popular Tools",
+      "frequency": "OpenCut (1077 stars/day), Win11Debloat (50k+ stars)",
+      "description": "Open-source alternatives to mainstream tools are consistently trending. The pattern: take a popular but increasingly monetized/restrictive tool, make an open version, ride the frustration wave.",
+      "satyaxbt_opportunity": "Running series on open-source alternatives to tools Indonesian creators use. Could cover video, design, productivity tools."
+    }
+  ],
+  "errors": [
+    {"tool": "tavily", "error": "rate_limited", "note": "API usage limit exceeded"},
+    {"tool": "x_search", "error": "credits_exhausted", "note": "xAI API out of credits"},
+    {"tool": "reddit", "error": "403_blocked", "note": "Reddit blocks non-authenticated requests"},
+    {"tool": "hacker_news", "error": "file_lock_stale", "note": "Intermittent lock issue, resolved on retry"}
+  ]
+}

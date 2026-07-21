@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-29",
+  "xAI": {
+    "used": 0,
+    "limit": 16,
+    "per_scan_limit": 2,
+    "last_failure": "2026-06-29T10:00:00Z",
+    "backoff_until": "2026-06-29T16:00:00Z",
+    "failure_reason": "spending_limit_exhausted_403"
+  },
+  "tavily": {
+    "used": 0,
+    "limit": 3,
+    "per_scan_limit": 1,
+    "last_failure": "2026-06-29T10:00:00Z",
+    "backoff_until": "2026-06-29T16:00:00Z",
+    "failure_reason": "plan_usage_limit_exceeded_432"
+  }
+}

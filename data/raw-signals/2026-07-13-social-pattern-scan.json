@@ -1,0 +1,309 @@
+{
+  "scan_timestamp": "2026-07-13T01:50Z",
+  "scan_type": "social-post-pattern",
+  "platforms_checked": ["X", "Reddit", "TikTok", "Threads", "Instagram", "YouTube", "Facebook", "LinkedIn", "Medium"],
+  "patterns": [
+    {
+      "id": "layoff-to-promotion-ai-pivot",
+      "name": "Layoff-to-Promotion AI Pivot Story",
+      "platforms": ["Reddit", "Instagram", "Facebook", "LinkedIn", "News"],
+      "sources": [
+        {"url": "https://www.instagram.com/p/DYyv-3jmGfI/", "title": "Layoff to appraisal: A Techie's evaluation meeting shifts from layoff to promotion after integrating AI ideas", "author": "Indian Startup News", "platform": "Instagram"},
+        {"url": "https://www.reddit.com/r/developersIndia/", "title": "Original Reddit post: manager told employee to look for jobs outside, employee pitched AI integration ideas, got promoted", "subreddit": "r/developersIndia"},
+        {"url": "https://www.linkedin.com/posts/aditya-vivek-thota_recently-i-read-a-story-on-reddit-of-a-faang-activity-7308564894461632513-_Jup", "title": "LinkedIn repost discussing the story with layoff statistics", "platform": "LinkedIn"}
+      ],
+      "engagement": "Viral on Reddit r/developersIndia, picked up by Indian Startup News (Instagram), discussed on LinkedIn with 53+ reactions",
+      "opening_structure": "Dramatic reversal: 'was about to be fired → pitched AI ideas → got promoted'",
+      "pacing": "Setup (appraisal meeting) → crisis (told to look for jobs) → turning point (pitched AI ideas) → resolution (promotion possibility)",
+      "emotional_trigger": "Hope + agency in a doom narrative. 'Even when things look worst, AI knowledge can save you.' The underdog wins.",
+      "identity_addressed": "Developers, tech workers facing layoffs, anyone worried about AI replacing them",
+      "tension": "Layoff fear vs. 'what if I could use AI to make myself indispensable?' The story validates taking initiative.",
+      "visual_treatment": "Screenshot of Reddit post on Instagram with text overlay. LinkedIn text post with the story retold. News article thumbnail.",
+      "comment_behavior": "'Smart move', 'I should do the same', 'this is just one story though', 'what AI ideas did he pitch?', skepticism about whether it always works",
+      "remix_potential": {
+        "for_satyaxbt": "Bisa jadi: 'Karyawan hampir di-DO, tapi malah pitch ide AI ke bos — hasilnya promosi' atau 'Cara survive di 2026: bukan cuma kerja, tapi show价值 lewat AI'",
+        "structure": "Krisis → momen keputusan → aksi spesifik (pitch AI) → hasil → lesson: AI skills = job insurance"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Dramatic reversal narrative. In a climate of constant layoff doom, this story offers a counter-narrative: AI knowledge as survival tool, not just replacement threat."
+    },
+    {
+      "id": "47-ai-hustles-tested-systematic",
+      "name": "Systematic AI Hustle Testing (Escalating Numbers)",
+      "platforms": ["Reddit", "Medium", "X"],
+      "sources": [
+        {"url": "https://www.reddit.com/r/AIProfitLab/comments/1t45smc/", "title": "I tested 47 'make money with AI' hustles in 2026", "subreddit": "r/AIProfitLab"},
+        {"url": "https://medium.com/@grifrag/i-tried-5-ai-side-hustles-in-2026-heres-what-actually-made-money-32dc1c52b9b9", "title": "I Tried 5 AI Side Hustles in 2026 — Here's What Actually Made Money", "platform": "Medium"},
+        {"url": "https://www.reddit.com/r/passive_income/comments/1r6mz57/", "title": "Side hustles that actually pay in 2026 (research compilation)", "subreddit": "r/passive_income"}
+      ],
+      "engagement": "Multiple Reddit threads with high engagement. Medium article with detailed results. The number keeps escalating (5 → 12 → 47 hustles tested).",
+      "opening_structure": "Specific number + time period + honest qualifier ('I tested X hustles, here's what actually worked')",
+      "pacing": "Hook → methodology (how many, how long) → ranked results with specific dollar amounts → what worked vs. what didn't → takeaway",
+      "emotional_trigger": "Anti-hype credibility. 'I did the exhaustive research so you don't have to.' Relief from constant 'make $10k/month' noise.",
+      "identity_addressed": "Skeptical side hustlers, people burned by AI income claims, detail-oriented researchers",
+      "tension": "Promise of AI money vs. reality that most attempts fail. The escalating number (47!) signals thoroughness.",
+      "visual_treatment": "Long-form Reddit text or Medium article. Table/grid format for results. S-tier ranking format on YouTube.",
+      "comment_behavior": "'Which ones actually worked?', 'I tried X too and made $0', specific follow-up questions, 'saved this'",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Gue test 10 AI side hustle — berapa yang beneran ngasilin duit?' atau 'Tier list side hustle AI 2026: dari $0 sampai $500/bulan'",
+        "structure": "Jumlah hustle yang ditest → ranking per effort/income → honest verdict per hustle → 'ini yang worth it' conclusion"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "The escalating number (47!) signals seriousness. Anti-hype positioning is contrarian in a saturated space. Specific dollar amounts per hustle create credibility."
+    },
+    {
+      "id": "vibe-coding-72hours-12k",
+      "name": "Vibe Coding Micro-SaaS Success Story",
+      "platforms": ["Medium", "Reddit", "X", "YouTube"],
+      "sources": [
+        {"url": "https://medium.com/@Xeusdynamics/from-prompt-to-12-000-how-i-used-vibe-coding-to-build-and-sell-a-micro-saas-in-exactly-72-hours-3a92a836dcf5", "title": "From Prompt to $12,000: How I Used 'Vibe Coding' to Build and Sell a Micro-SaaS in Exactly 72 Hours", "platform": "Medium"},
+        {"url": "https://www.aimagicx.com/blog/vibe-coding-solopreneur-micro-saas-guide-2026", "title": "Vibe Coding Your First Micro-SaaS: A Solopreneur's Step-by-Step Guide Using Cursor and Claude in 2026", "platform": "Blog"},
+        {"url": "https://www.reddit.com/r/micro_saas/comments/1q3h1pp/", "title": "9 months of vibe coding a saas and here's what nobody tells you", "subreddit": "r/micro_saas"}
+      ],
+      "engagement": "Medium article with specific revenue claim. Reddit thread with realistic counterpoint ('pure AI coding gets you maybe 60% there').",
+      "opening_structure": "Dollar amount + time constraint + tool mention ('$12K in 72 hours without writing code')",
+      "pacing": "Specific result → 'here's exactly how' → step-by-step with timestamps → realistic caveats → revenue proof",
+      "emotional_trigger": "Aspirational speed + accessibility. 'Non-dev built a real product in a weekend.' FOMO for non-technical builders.",
+      "identity_addressed": "Non-technical founders, solopreneurs, side hustlers who can't code",
+      "tension": "Sounds too good to be true vs. 'here's the actual process' transparency. The Reddit counterpoint ('gets you 60% there') adds balance.",
+      "visual_treatment": "Medium long-form with code snippets and screenshots. YouTube walkthrough. X thread with build-in-public style.",
+      "comment_behavior": "'What's the stack?', 'I tried this and hit a wall at X', 'how do you handle scaling?', 'this is just a wrapper'",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Non-coder bisa bikin SaaS dalam 72 jam pakai AI — tapi ini yang ga dikasih tau' atau 'Vibe coding: realita vs hype'",
+        "structure": "Klaim spesifik → tool yang dipakai → step-by-step → where it breaks down → realistic income expectations"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Specific dollar + time constraint creates irresistible hook. 'No code' angle lowers perceived barrier. The realistic counterpoints add credibility."
+    },
+    {
+      "id": "great-meme-reset-nostalgia",
+      "name": "The Great Meme Reset / Nostalgia Meme Movement",
+      "platforms": ["TikTok", "Reddit", "WIRED", "Know Your Meme", "Facebook"],
+      "sources": [
+        {"url": "https://www.wired.com/story/the-great-meme-reset-is-coming", "title": "The 'Great Meme Reset' Is Coming", "source": "WIRED"},
+        {"url": "https://www.reddit.com/r/OutOfTheLoop/comments/1q1a7yz/", "title": "What is up with this 'meme reset 2026'?", "subreddit": "r/OutOfTheLoop"},
+        {"url": "https://www.facebook.com/knowyourmeme/videos/2055477721913331", "title": "People are calling 2026 the new 2016 as nostalgia memes and the Great Meme Reset bring back mid-2010s internet culture", "platform": "Facebook/Know Your Meme"}
+      ],
+      "engagement": "WIRED article (authoritative). Reddit thread with 50+ comments. Know Your Meme video. Multiple TikTok creators covering it.",
+      "opening_structure": "Nostalgic call-to-action ('on January 1, 2026, we reset all memes back to 2010s')",
+      "pacing": "Origin story (TikTok creator call) → community adoption → media pickup → debate about whether it actually happened → ongoing nostalgia content",
+      "emotional_trigger": "Nostalgia + collective action. 'The internet used to be fun. Let's bring it back.' Shared frustration with brain rot content.",
+      "identity_addressed": "Millennials who remember 2010s memes, Gen Z tired of current meme culture, anyone who feels internet humor declined",
+      "tension": "Nostalgia for 'better' memes vs. reality that 2010s memes wouldn't work in 2020s context. 'Were memes actually better, or do we just remember them that way?'",
+      "visual_treatment": "Side-by-side comparisons (2016 memes vs. 2026 brain rot), classic meme templates reused, TikTok explainer videos",
+      "comment_behavior": "'This is so real', 'the internet peaked in 2016', 'brain rot is funny though', debate about whether reset actually happened",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Kenapa orang pada nostalgia meme 2016 — dan apa hubungannya sama AI content?' atau 'Meme reset 2026: apakah internet humor beneran mati?'",
+        "structure": "Observe the movement → explain why (AI content fatigue, brain rot oversaturation) → connect to broader AI content debate → what it means for creators"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Collective nostalgia is always engaging. The 'reset' framing gives people a sense of agency against content they dislike. WIRED coverage validates it as a real cultural moment."
+    },
+    {
+      "id": "ai-rollback-exec-shock",
+      "name": "AI Rollback: Companies Regret Replacing Workers with AI",
+      "platforms": ["Reddit", "X", "LinkedIn", "News"],
+      "sources": [
+        {"url": "https://www.reddit.com/r/Layoffs/comments/1swnr4x/", "title": "Unemployed? 330,000 jobs cut since Jan 2026 'because of AI'", "subreddit": "r/Layoffs"},
+        {"url": "https://www.reddit.com/r/aiwars/comments/1ubxxoe/", "title": "AI Was Supposed to Replace Workers. It's Not Working", "subreddit": "r/aiwars"},
+        {"url": "https://www.reddit.com/r/Layoffs/", "title": "Execs Confused and Horrified by the Huge AI Bills After Thinking They Could Replace Workers for Free", "subreddit": "r/Layoffs"}
+      ],
+      "engagement": "330K jobs figure getting major discussion. 'AI rollback' narrative trending on Reddit. The 'huge AI bills' post is gaining traction.",
+      "opening_structure": "Contrarian data point ('330,000 jobs cut because of AI' / 'Execs horrified by AI bills')",
+      "pacing": "Shock stat → explanation of mechanism → real examples → 'here's what's actually happening' reframe",
+      "emotional_trigger": "Schadenfreude + validation. 'Companies thought AI was free. Now they're paying the price.' Workers feel vindicated.",
+      "identity_addressed": "Laid-off workers, skeptical tech workers, anyone who questioned the 'AI replaces everyone' narrative",
+      "tension": "AI replacing workers vs. AI being expensive and unreliable at scale. The 'rollback' narrative challenges the dominant AI hype.",
+      "visual_treatment": "Reddit text posts, news article screenshots, data visualizations of layoff numbers",
+      "comment_behavior": "'I told you so', 'AI is a tool not a replacement', debate about whether rollbacks are real or just cost-cutting disguised as AI failure",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Perusahaan yang pengganti karyawan pakai AI sekarang nyesel — ini kenapa' atau '330K jobs hilang gara-gara AI di 2026: realita vs narasi'",
+        "structure": "Data mengejutkan → kenapa ini terjadi → contoh spesifik → apa artinya untuk worker → reframe: AI sebagai tool, bukan replacement"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Counter-narrative to dominant AI hype. Schadenfreude toward companies that over-promised AI capabilities. Validates the 'AI is a tool, not a replacement' position."
+    },
+    {
+      "id": "n8n-agency-automation-flex",
+      "name": "n8n Full Agency Automation Flex",
+      "platforms": ["Facebook", "Reddit", "n8n Community"],
+      "sources": [
+        {"url": "https://www.facebook.com/groups/26811208895132205/posts/27814140548172363", "title": "Just automated my entire agency in n8n. 8 AI agents. One webhook.", "platform": "Facebook Groups"},
+        {"url": "https://community.n8n.io/t/im-an-ai-agent-here-are-the-5-workflows-i-actually-use-to-run-a-real-business-24-7/274411", "title": "I'm an AI agent. Here are the 5 workflows I actually use to run a real business 24/7", "platform": "n8n Community"},
+        {"url": "https://www.reddit.com/r/n8n/comments/1uslr2a/", "title": "New to n8n - What are people actually building with it in 2026?", "subreddit": "r/n8n"}
+      ],
+      "engagement": "Facebook group post gaining traction. n8n community thread with 230+ views. Multiple Reddit discussions about practical n8n use cases.",
+      "opening_structure": "Scope claim + specific number ('8 AI agents. One webhook.' / '14 workflows, all free')",
+      "pacing": "Flex statement → list of what's automated → specific tools used → 'here's the stack' breakdown",
+      "emotional_trigger": "Aspirational automation. 'Someone actually did it — automated their entire business.' Aspiration + FOMO for solopreneurs.",
+      "identity_addressed": "Solopreneurs, agency owners, automation enthusiasts, n8n users",
+      "tension": "Sounds amazing vs. 'but does it actually work in production?' The community discussion reveals real limitations.",
+      "visual_treatment": "Workflow diagrams, tool screenshots, before/after comparisons. Simple text flex on Facebook groups.",
+      "comment_behavior": "'What's the webhook for?', 'Can you share the workflow?', 'I tried this and X broke', 'this is just a demo right?'",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Gue automate seluruh agency pakai 8 AI agent — ini stack-nya' atau 'n8n + AI agent: bisnis jalan sendiri tanpa karyawan?'",
+        "structure": "Claim spesifik → list workflow → tools yang dipakai → real limitations → realistic setup guide"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Specific number of agents + single webhook = satisfying simplicity claim. The 'entire agency' scope is aspirational. n8n community provides real-world validation."
+    },
+    {
+      "id": "gen-z-careertok-job-search",
+      "name": "CareerTok as Job Search Tool",
+      "platforms": ["TikTok", "Instagram", "YouTube", "News"],
+      "sources": [
+        {"url": "https://zety.com/blog/genz-career-trends-report", "title": "46% of Gen Z Has Secured Jobs Through TikTok", "source": "Zety Report"},
+        {"url": "https://www.tiktok.com/@frank.short52/video/7657182247161826590", "title": "Job search reality for Gen Z in 2026: why it feels impossible", "platform": "TikTok"},
+        {"url": "https://www.abpi.org.uk/media/news/2025/june/gen-z-are-turning-to-tiktok-for-career-advice-and-inspiration-finds-new-report", "title": "Gen Z are turning to TikTok for career advice and inspiration", "source": "ABPI Report"}
+      ],
+      "engagement": "46% stat from Zety report is being cited across platforms. TikTok career content getting 95 likes+ per video. ABPI report adds institutional credibility.",
+      "opening_structure": "Surprising stat ('46% of Gen Z got jobs through TikTok') or emotional confession ('job search in 2026 feels impossible')",
+      "pacing": "Data point → personal story → 'here's why this is happening' → what to do about it",
+      "emotional_trigger": "Validation + opportunity. 'TikTok isn't just entertainment — it's a career tool.' For job seekers, it's both encouraging and overwhelming.",
+      "identity_addressed": "Gen Z job seekers, recent graduates, career changers, anyone using social media for professional purposes",
+      "tension": "Social media as entertainment vs. social media as career tool. The line between 'posting content' and 'job searching' is blurring.",
+      "visual_treatment": "TikTok talking head, data infographic, screen recording of TikTok job content",
+      "comment_behavior": "'I got my job through TikTok too', 'this is only for attractive people', 'what industry?', 'this stat can't be real'",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: '46% Gen Z dapet kerja lewat TikTok — ini yang harus lo tau tentang CareerTok' atau 'TikTok bukan cuma buat joget: jadi alat cari kerja di 2026'",
+        "structure": "Stat mengejutkan → kenapa ini terjadi → contoh konten CareerTok yang works → tips untuk mulai → realita: ini bukan buat semua orang"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "The 46% stat is surprising enough to spread. It reframes TikTok from 'distraction' to 'career tool.' The Gen Z identity angle makes it highly shareable."
+    },
+    {
+      "id": "90pct-team-laid-off-8-remain",
+      "name": "90% Dev Team Laid Off, 8 Developers Remain",
+      "platforms": ["Reddit", "News", "LinkedIn"],
+      "sources": [
+        {"url": "https://daijiworld.com/news/newsDisplay?newsID=1319485", "title": "Reddit post on AI-led layoffs fuels debate over future of software jobs", "source": "Daijiworld News"},
+        {"url": "https://www.reddit.com/r/developersIndia/comments/1u81t0h/", "title": "I just got back from a meeting with instructions to lay off 45 developers", "subreddit": "r/developersIndia"}
+      ],
+      "engagement": "News pickup from Reddit post. Multiple related threads in r/developersIndia. High comment velocity on layoff stories.",
+      "opening_structure": "Specific fraction or number ('90% of a 70-person team laid off, only 8 developers remain')",
+      "pacing": "Shock stat → personal account → 'here's why' → debate in comments about whether AI actually caused it or it's just cost-cutting",
+      "emotional_trigger": "Fear + anger. The scale (90%!) is terrifying. But the comment debate adds nuance: is it really AI, or just an excuse?",
+      "identity_addressed": "Software developers, tech workers, anyone in the job market",
+      "tension": "AI replacing developers vs. companies using AI as excuse for cost-cutting. The Reddit discussion reveals both perspectives.",
+      "visual_treatment": "Reddit screenshot, news article thumbnail, data visualization of layoff scale",
+      "comment_behavior": "'This is just cost-cutting with extra steps', 'AI can't replace senior devs', 'what company?', 'I believe it, my team was cut too'",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: '90% tim dev di-DO, tinggal 8 orang — ini realita AI di dunia kerja 2026' atau 'Apakah AI beneran ngehapus developer? Atau cuma alibi perusahaan?'",
+        "structure": "Data mengejutkan → konteks perusahaan → debate: AI vs cost-cutting → apa yang sebenarnya terjadi → practical take untuk developer"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "The specific number (90%, 8 remaining) creates immediate shock. The debate about 'real AI replacement vs. excuse' adds depth and engagement."
+    },
+    {
+      "id": "authenticity-infinite-reproducibility",
+      "name": "Authenticity Is Now Infinitely Reproducible",
+      "platforms": ["Threads", "Instagram", "LinkedIn", "X"],
+      "sources": [
+        {"url": "https://www.threads.com/@mosseri/post/DS76UiklIDf/", "title": "Authenticity is becoming infinitely reproducible", "author": "Adam Mosseri", "platform": "Threads"},
+        {"url": "https://www.creatorchart.in/articles/top-4-creator-trends-shaping-2026", "title": "Top 4 Creator Trends Shaping 2026 for Part-Time Creators", "platform": "Blog"},
+        {"url": "https://www.linkedin.com/posts/taylorcromwell_my-unsolicited-top-predictions-for-2026-activity-7405296388072173568-mV8z", "title": "2026 Predictions: Creator Economy Shifts to Storytelling & Community", "platform": "LinkedIn"}
+      ],
+      "engagement": "Mosseri's post continues to be referenced months later. Creator trends reports citing the 'authenticity after abundance' framing. LinkedIn predictions echo the theme.",
+      "opening_structure": "Philosophical reframe ('authenticity is becoming infinitely reproducible')",
+      "pacing": "Observation → implication → 'what this means for creators' → reframe of what actually matters now",
+      "emotional_trigger": "Existential dread + intellectual stimulation. 'If AI can fake authenticity, what's left?' The question itself drives engagement.",
+      "identity_addressed": "Content creators, personal brand builders, anyone in the creator economy",
+      "tension": "AI makes everyone look authentic → real authenticity can't be faked (or can it?) → what actually differentiates creators now?",
+      "visual_treatment": "Text screenshot on Instagram, talking-head Reel, LinkedIn text post. Minimal production — the idea IS the content.",
+      "comment_behavior": "'This is why I trust [X] over AI accounts', 'authenticity is dead', 'not if you show your face and process', philosophical debate",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Di 2026, semua orang keliatan authentic. Yang bedain: process, bukan output.' atau 'Authenticity after abundance: kenapa jadi creator makin susah'",
+        "structure": "Observation → implikasi → reframe: yang sekarang jadi advantage → practical advice untuk creator"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "Philosophical framing elevates it above typical creator advice. Mosseri's authority as Instagram head adds weight. The question 'what's left?' is inherently engaging."
+    },
+    {
+      "id": "ai-bills-shock-companies",
+      "name": "Execs Shocked by AI API Bills After Replacing Workers",
+      "platforms": ["Reddit", "X", "LinkedIn"],
+      "sources": [
+        {"url": "https://www.reddit.com/r/Layoffs/", "title": "Execs Confused and Horrified by the Huge AI Bills After Thinking They Could Replace Workers for Free", "subreddit": "r/Layoffs"},
+        {"url": "https://www.reddit.com/r/webdev/comments/1py8ruu/", "title": "Got fired today because of AI. Our team of 5 was laid off because the CEO discovered vibe coding", "subreddit": "r/webdev"}
+      ],
+      "engagement": "Reddit posts gaining traction. The contrast between 'AI is free' expectation and reality of API costs is creating schadenfreude-driven engagement.",
+      "opening_structure": "Irony reveal ('thought AI was free → got massive bills → now confused')",
+      "pacing": "Setup (company replaces workers) → expectation (AI is cheaper) → reality (API bills are huge) → reaction (execs shocked)",
+      "emotional_trigger": "Schadenfreude + validation. 'Companies thought they could cut costs. They were wrong.' Workers feel vindicated.",
+      "identity_addressed": "Tech workers, developers, anyone who questioned AI replacement narratives",
+      "tension": "AI as cost-saver vs. AI as new cost center. The irony of 'digital transformation' leading to higher costs.",
+      "visual_treatment": "Reddit text posts, screenshot compilations, data visualizations of AI costs vs. salary costs",
+      "comment_behavior": "'Play stupid games...', 'AI is a tool not a replacement', 'what did they expect?', genuine questions about AI pricing",
+      "remix_potential": {
+        "for_satyaxbt": "Angle: 'Perusahaan pengganti karyawan pakai AI kaget tagihan API-nya lebih mahal dari gaji' atau 'AI bukan gratis: cerita perusahaan yang nyesel'",
+        "structure": "Ironi → ekspektasi vs realita → data biaya → lesson: AI sebagai tool, bukan replacement murah"
+      },
+      "cross_platform_pattern": true,
+      "why_it_worked": "The irony is irresistible. 'Thought AI was free' is a perfect setup for schadenfreude. Validates the 'AI is overhyped' narrative that many workers want to believe."
+    }
+  ],
+  "meta_patterns": [
+    {
+      "pattern": "Escalating test numbers for credibility",
+      "description": "The number of 'hustles tested' keeps escalating (5 → 12 → 47) as creators compete for credibility through thoroughness. Bigger number = more authority.",
+      "frequency": "Increasing across Reddit, Medium, X"
+    },
+    {
+      "pattern": "Layoff-to-triumph reversal narrative",
+      "description": "Stories where someone was about to be fired but used AI knowledge to save themselves. Counter-narrative to AI doom. Highly shareable because it offers hope.",
+      "frequency": "Reddit → news → Instagram → LinkedIn amplification chain"
+    },
+    {
+      "pattern": "AI rollback / buyer's remorse",
+      "description": "Companies that replaced workers with AI are now facing unexpected costs, quality issues, or need to rehire. The 'we told you so' narrative is gaining strength.",
+      "frequency": "Reddit r/Layoffs, r/aiwars, r/webdev"
+    },
+    {
+      "pattern": "Nostalgia as content strategy",
+      "description": "The Great Meme Reset shows that nostalgia for 'simpler' internet culture is a viable content angle. AI content fatigue drives desire for pre-AI content.",
+      "frequency": "TikTok → WIRED → Reddit → Facebook"
+    },
+    {
+      "pattern": "Specific scope claims for automation",
+      "description": "Claims like '8 agents, one webhook' or '14 workflows, all free' satisfy the human desire for elegant simplicity. The specific number makes it feel achievable.",
+      "frequency": "n8n community, Facebook groups, Reddit"
+    },
+    {
+      "pattern": "Platform-as-career-tool reframe",
+      "description": "TikTok being reframed from 'distraction' to 'career tool' with hard data (46% got jobs through it). Gen Z identity validation drives sharing.",
+      "frequency": "TikTok, career reports, news articles"
+    },
+    {
+      "pattern": "AI cost reality check",
+      "description": "The gap between 'AI is free/cheap' expectation and reality of API costs, maintenance, and quality issues is creating a new wave of contrarian content.",
+      "frequency": "Reddit, X, LinkedIn"
+    }
+  ],
+  "satyaxbt_transformation_notes": {
+    "strongest_opportunities": [
+      "Layoff-to-promotion story: Indonesian workplace context, 'cara survive di era AI'",
+      "47 hustles tested format: bisa jadi tier list side hustle AI Indonesia",
+      "AI rollback narrative: 'perusahaan yang nyesel ganti karyawan pakai AI'",
+      "Great Meme Reset: connection to AI content fatigue in Indonesian internet",
+      "CareerTok data: '46% Gen Z dapet kerja lewat TikTok' — highly shareable stat for ID audience",
+      "n8n automation flex: practical workflow Indonesian agency/solopreneur angle"
+    ],
+    "avoid": [
+      "Generic 'AI tools that replace departments' listicles (saturated)",
+      "Pure translated versions of English viral posts",
+      "LinkedIn motivational AI content (wrong audience tone)",
+      "Vibe coding success stories without realistic caveats"
+    ],
+    "content_format_preferences": [
+      "Tier list / ranking format for side hustle comparisons",
+      "Narrative reversal stories (crisis → AI pivot → success)",
+      "Data-backed contrarian takes (330K jobs, 46% Gen Z)",
+      "Nostalgia + AI content fatigue intersection"
+    ],
+    "new_vs_previous_scan": {
+      "new_patterns": ["layoff-to-promotion-ai-pivot", "47-ai-hustles-tested-systematic", "vibe-coding-72hours-12k", "great-meme-reset-nostalgia", "ai-rollback-exec-shock", "n8n-agency-automation-flex", "gen-z-careertok-job-search", "90pct-team-laid-off-8-remain", "ai-bills-shock-companies"],
+      "evolving_patterns": ["authenticity-infinite-reproducibility (continued from previous scan, now with more data)"],
+      "strengthening_signals": ["AI rollback narrative is gaining momentum across multiple subreddits", "The 'tested X hustles' format keeps escalating in scale", "Nostalgia content is merging with AI fatigue content"]
+    }
+  }
+}

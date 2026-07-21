@@ -1,0 +1,103 @@
+{
+  "calendar": [
+    {
+      "day": 1,
+      "theme": "AI Tools Day",
+      "date": "2026-05-26",
+      "light_general": [
+        {"id": "L1-1", "content": "pilih satu: 10x your income atau 10x your free time? gak bisa dua-duanya.", "chars": 76, "type": "question"},
+        {"id": "L1-2", "content": "algoritma sosmed: konten lo bagus → 100 views, biasa → 10K views, cringe → 1M views. make it make sense..", "chars": 108, "type": "observation"},
+        {"id": "L1-3", "content": ""follow your passion" is bad advice. follow the money first. passion follows competence. competence follows repetition.", "chars": 118, "type": "hot_take"},
+        {"id": "L1-4", "content": "indonesia 2026: kurs 17K+, IHSG volatile, property stagnant, crypto some made it. diversifikasi bukan option. itu survival.", "chars": 133, "type": "observation"},
+        {"id": "L1-5", "content": "> be freelancer, kerja 12 jam/hari, cuan $2K/bulan, burnout. > be sistem builder, kerja 4 jam/hari, cuan sama, scalable. pilih.", "chars": 146, "type": "greentext"}
+      ],
+      "light_ai": [
+        {"id": "AI1-1", "content": "Claude trick: upload PDF → \"extract key insights in bullets\" → summary struktur. bisa juga: \"compare with [other PDF]\". research 10x faster.", "chars": 147, "type": "tip"},
+        {"id": "AI1-2", "content": "me: \"AI will automate everything\". also me: spends 30 minutes crafting the perfect prompt. the irony..", "chars": 104, "type": "relatable"},
+        {"id": "AI1-3", "content": "AI tools cycle: 1) launch \"game changer!\" 2) hype peak everyone uses it 3) saturation \"it's mid\" 4) integration invisible. we're at 2-3.", "chars": 162, "type": "observation"},
+        {"id": "AI1-4", "content": ""AI will replace jobs\" → nah. AI + human who knows how to use it → replaces human who doesn't. job stays, requirements change.", "chars": 137, "type": "hot_take"},
+        {"id": "AI1-5", "content": "vibe coding 2025: describe app ke Cursor → iterate 3-4x → deploy. waktu: 2 minggu → 2 hari. bukan future, ini sekarang.", "chars": 134, "type": "tutorial"}
+      ],
+      "article_ideas": [
+        {"id": "A1-1", "title": "Claude Projects: The Feature Nobody Uses (But Should)", "angle": "deep_dive", "keywords": ["claude", "projects", "workflow"]},
+        {"id": "A1-2", "title": "I Automated My Content Pipeline with n8n + Claude", "angle": "tutorial", "keywords": ["automation", "n8n", "content"]},
+        {"id": "A1-3", "title": "Why Most AI 'Hacks' Don't Work (And What Actually Does)", "angle": "myth_busting", "keywords": ["ai", "productivity", "reality"]},
+        {"id": "A1-4", "title": "Building a Second Brain with AI: My Setup", "angle": "personal_system", "keywords": ["pkm", "second_brain", "ai"]},
+        {"id": "A1-5", "title": "The $0 to $10K AI Freelancer Roadmap", "angle": "monetization", "keywords": ["freelance", "ai", "income"]}
+      ],
+      "long_form": [
+        {"id": "LF1-1", "hook": "🧵 AI agents are coming to crypto. Here's what that actually means:", "topic": "ai_web3", "format": "thread"},
+        {"id": "LF1-2", "hook": "Most people ask Claude generic questions. Here's my actual workflow for finding alpha:", "topic": "claude_research", "format": "tutorial"},
+        {"id": "LF1-3", "hook": "Everyone talks about AI trading bots. The real play? AI-powered due diligence.", "topic": "ai_trading", "format": "hot_take"},
+        {"id": "LF1-4", "hook": "2023: \"learn Solidity\". 2025: \"learn prompting\". Same outcome, different path.", "topic": "web3_dev", "format": "story"},
+        {"id": "LF1-5", "hook": "Tech analysis is easy. Narrative analysis is harder. Here's both for ZKsync:", "topic": "zksync", "format": "analysis"}
+      ]
+    },
+    {
+      "day": 2,
+      "theme": "Crypto Market Day",
+      "date": "2026-05-27",
+      "light_general": [
+        {"id": "L2-1", "content": "bull market lesson: take profits feels wrong until it doesn't. bear market lesson: buying feels wrong until it doesn't. timing is hard.", "chars": 148, "type": "observation"},
+        {"id": "L2-2", "content": "crypto twitter be like: BTC 100K → \"we're so back\", BTC 95K → \"it's over\", BTC 98K → \"we're so back\". pick a side.", "chars": 132, "type": "observation"},
+        {"id": "L2-3", "content": "unpopular opinion: most airdrop farmers would make more flipping burgers. time is the real cost.", "chars": 102, "type": "hot_take"},
+        {"id": "L2-4", "content": "> be me, 2021, all in on altcoins, -80%, cope. > be me, 2024, DCA BTC only, chill. same person, different lesson.", "chars": 122, "type": "greentext"},
+        {"id": "L2-5", "content": "question: what's your biggest crypto regret? mine: not buying more when everyone was scared.", "chars": 88, "type": "question"}
+      ],
+      "light_ai": [
+        {"id": "AI2-1", "content": "use Claude untuk analyze on-chain data: paste wallet activity → \"identify patterns\" → get insights. manual work: 2 jam. AI: 30 detik.", "chars": 149, "type": "tip"},
+        {"id": "AI2-2", "content": "AI prediction models for crypto: 50% accuracy. coin flip: 50% accuracy. difference? one costs $200/month subscription.", "chars": 133, "type": "sarcastic"},
+        {"id": "AI2-3", "content": "build a crypto news summarizer: RSS feed → Claude → Telegram bot. stay informed tanpa information overload.", "chars": 110, "type": "tutorial"},
+        {"id": "AI2-4", "content": "me using AI untuk research: \"analyze this whitepaper\" → AI: \"here's 10 red flags\" → me: ignore, ape anyway → rekt. every time.", "chars": 138, "type": "relatable"},
+        {"id": "AI2-5", "content": "the best AI crypto tool isn't a trading bot. it's a research assistant yang bisa baca 100 pages in 2 minutes.", "chars": 115, "type": "observation"}
+      ],
+      "article_ideas": [
+        {"id": "A2-1", "title": "On-Chain Analysis for Beginners: What Actually Matters", "angle": "edu", "keywords": ["onchain", "analysis", "crypto"]},
+        {"id": "A2-2", "title": "I Tracked 100 Airdrop Farmers for 6 Months. Here's What I Learned", "angle": "research", "keywords": ["airdrop", "farming", "data"]},
+        {"id": "A2-3", "title": "The Psychology of Market Cycles: Why We Repeat the Same Mistakes", "angle": "psychology", "keywords": ["trading", "psychology", "cycles"]},
+        {"id": "A2-4", "title": "ZKsync vs Arbitrum: A Technical Comparison", "angle": "comparison", "keywords": ["zksync", "arbitrum", "l2"]},
+        {"id": "A2-5", "title": "How to Spot a Rug Pull Before It Happens", "angle": "security", "keywords": ["scam", "rug", "safety"]}
+      ],
+      "long_form": [
+        {"id": "LF2-1", "hook": "I analyzed 50 crypto portfolios that made it vs 50 that didn't. The difference wasn't luck:", "topic": "portfolio_analysis", "format": "research"},
+        {"id": "LF2-2", "hook": "The airdrop meta is dead. Long live the airdrop meta. Here's what changed:", "topic": "airdrop_meta", "format": "analysis"},
+        {"id": "LF2-3", "hook": "Most people trade with their emotions. I built a system to trade with data. Here's how:", "topic": "trading_system", "format": "tutorial"},
+        {"id": "LF2-4", "hook": "ZKsync's $ZK staking just hit 320M. What this means for the ecosystem:", "topic": "zksync_staking", "format": "alpha"},
+        {"id": "LF2-5", "hook": "Crypto twitter told me to buy the dip in 2022. I did. It dipped more. Here's what I learned:", "topic": "bear_market", "format": "story"}
+      ]
+    },
+    {
+      "day": 3,
+      "theme": "Productivity & Systems",
+      "date": "2026-05-28",
+      "light_general": [
+        {"id": "L3-1", "content": "systems > goals. goals are destinations, systems are vehicles. you don't rise to your goals, you fall to your systems.", "chars": 133, "type": "observation"},
+        {"id": "L3-2", "content": "the 4-hour workweek is possible. but you need 4 years of 80-hour weeks to build the systems first.", "chars": 105, "type": "observation"},
+        {"id": "L3-3", "content": "productivity porn: buying new apps, organizing Notion, color-coding calendars. actual work: scary, do that instead.", "chars": 129, "type": "hot_take"},
+        {"id": "L3-4", "content": "> be me, todo list 50 items, stressed. > be me, todo list 3 items, focused. quality of work: night and day.", "chars": 115, "type": "greentext"},
+        {"id": "L3-5", "content": "what's one system that saved you hours this week? share below 👇", "chars": 70, "type": "question"}
+      ],
+      "light_ai": [
+        {"id": "AI3-1", "content": "Claude untuk meeting notes: record → upload transcript → \"extract action items & decisions\" → done. 1 hour meeting → 2 min summary.", "chars": 141, "type": "tip"},
+        {"id": "AI3-2", "content": "automate email responses: Claude analyzes → drafts reply → you approve. handle 10x volume tanpa losing personal touch.", "chars": 117, "type": "tutorial"},
+        {"id": "AI3-3", "content": "AI won't replace your job. someone using AI to do 10x your output will. the gap is widening daily.", "chars": 108, "type": "observation"},
+        {"id": "AI3-4", "content": "me: \"I'll just check this one thing\" → 2 hours later → nothing done. solution: AI blockers, focus modes, discipline.", "chars": 106, "type": "relatable"},
+        {"id": "AI3-5", "content": "build a personal AI assistant: knows your style, your history, your preferences. scale yourself.", "chars": 95, "type": "vision"}
+      ],
+      "article_ideas": [
+        {"id": "A3-1", "title": "The Productivity System That Actually Works (After Trying 20+)", "angle": "personal", "keywords": ["productivity", "systems", "gtd"]},
+        {"id": "A3-2", "title": "How I Use AI to Handle 80% of My Administrative Work", "angle": "tutorial", "keywords": ["automation", "admin", "ai"]},
+        {"id": "A3-3", "title": "Deep Work in the Age of AI: Why Focus Matters More Than Ever", "angle": "philosophy", "keywords": ["deep_work", "focus", "ai"]},
+        {"id": "A3-4", "title": "Building a Second Brain: My Complete Setup (2026 Edition)", "angle": "system", "keywords": ["second_brain", "pkm", "notion"]},
+        {"id": "A3-5", "title": "From Burnout to Balance: How Systems Saved My Sanity", "angle": "story", "keywords": ["burnout", "systems", "health"]}
+      ],
+      "long_form": [
+        {"id": "LF3-1", "hook": "I tracked every minute of my day for 30 days. The results were embarrassing:", "topic": "time_tracking", "format": "research"},
+        {"id": "LF3-2", "hook": "The 4-hour workweek is a lie. The 4-hour deep work day is real. Here's how to build it:", "topic": "deep_work", "format": "tutorial"},
+        {"id": "LF3-3", "hook": "Most productivity advice is written by people who've never built anything. Here's what actually works:", "topic": "productivity", "format": "hot_take"},
+        {"id": "LF3-4", "hook": "I automated my entire content workflow. From 20 hours/week to 4. Here's the system:", "topic": "automation", "format": "tutorial"},
+        {"id": "LF3-5", "hook": "The paradox of productivity: the more tools you use, the less you produce. Here's why:", "topic": "tools", "format": "analysis"}
+      ]
+    }
+  ]
+}

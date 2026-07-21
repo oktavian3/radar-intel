@@ -1,0 +1,94 @@
+{
+  "scan_timestamp": "2026-07-13T05:50Z",
+  "scan_type": "social-post-pattern",
+  "scan_number": 3,
+  "platforms_checked": ["X", "Reddit", "TikTok", "Instagram", "Threads", "YouTube", "Facebook", "Medium"],
+  "new_patterns_count": 10,
+  "deduplication_notes": "Patterns from scan 1-2 that appeared again but with no new signal: layoff-to-promotion, 47-hustles-tested, vibe-coding, n8n-automation, CareerTok, AI rollback, authenticity-reproducibility. These remain relevant but did not produce new pattern variations in this scan window.",
+  "meta_patterns": [
+    {
+      "pattern": "Anti-hype honesty is the new engagement bait",
+      "description": "The 'quiet hustles', 'honest review', 'nobody tells you', and 'modest earnings' formats are all contrarian framings that exploit oversaturation of exaggerated claims. Honesty IS the hook now.",
+      "frequency": "Medium, Reddit, X — increasing",
+      "satyaxbt_angle": "Indonesian audience is especially tired of '$10K/bulan' AI content. Honest, modest framing is underserved in Bahasa."
+    },
+    {
+      "pattern": "Tiered lists dominate information-heavy niches",
+      "description": "S/A/B/C tier format is being used for: airdrop farming, AI skills, side hustles, tools. The hierarchy creates instant clarity in overwhelming spaces.",
+      "frequency": "X, Reddit, crypto Twitter — dominant",
+      "satyaxbt_angle": "Tier list format translates well to Bahasa Indonesia. 'Tier list skill AI 2026' is high-potential."
+    },
+    {
+      "pattern": "Gap/reframe structure for contrarian positioning",
+      "description": "'Most people are doing X wrong' or 'The gap is simple' — positions reader as potential insider. Creates FOMO + intellectual engagement simultaneously.",
+      "frequency": "X, Medium — widespread",
+      "satyaxbt_angle": "The 'gap' framing works for any topic where audience feels overwhelmed. AI tools, crypto strategies, career advice."
+    },
+    {
+      "pattern": "Platform efficiency data as content",
+      "description": "Data about platform performance (Threads 8x reach, Reels vs carousel saves) is itself viral content. Numbers cut through opinion.",
+      "frequency": "Blog reports, YouTube, Reddit — growing",
+      "satyaxbt_angle": "Share platform strategy data as standalone content. 'Kenapa lo harus coba Threads' with real numbers."
+    },
+    {
+      "pattern": "Ironic utility / brainrot as shareable format",
+      "description": "Tools that produce absurd output (brainrot translator, slang converter) are optimized for DM-sharing. The irony makes them feel like inside jokes.",
+      "frequency": "X, TikTok — trending",
+      "satyaxbt_angle": "Indonesian slang translator (Bahasa normal → Bahasa Gen Z internet) could work similarly."
+    },
+    {
+      "pattern": "Episodic build-in-public with earned open loops",
+      "description": "Series formats with genuine uncertainty (not clickbait) create returning viewers. The open loop must be earned by real stakes.",
+      "frequency": "TikTok, X, YouTube — consistent",
+      "satyaxbt_angle": "30-day challenge serials with real outcomes. 'Gue coba [X] selama 30 hari pakai AI' with honest progress."
+    },
+    {
+      "pattern": "AI one-person company debate intensifying",
+      "description": "Dario Amodei's claim is being debated across Reddit, X, LinkedIn. The 'how far can one person go with AI?' question is generating massive engagement.",
+      "frequency": "Reddit r/SaaS, X, LinkedIn — fresh",
+      "satyaxbt_angle": "Indonesian solopreneur angle: 'Bisakah satu orang jadi founder sukses pakai AI? Limit-nya di mana?'"
+    },
+    {
+      "pattern": "Gen Z slang as evergreen content engine",
+      "description": "Glossary/translation format is infinitely renewable as new slang emerges. The generational gap creates permanent humor source.",
+      "frequency": "X, TikTok — consistent evergreen",
+      "satyaxbt_angle": "Kamus slang internet Indonesia 2026 — evergreen series format."
+    }
+  ],
+  "cross_platform_observations": {
+    "x": "Dominant for: tiered lists, contrarian reframes, skill posts, debate. Engagement driven by bookmark-worthy content + hot takes.",
+    "reddit": "Dominant for: honest experiences, debate threads, detailed breakdowns. High comment quality.",
+    "tiktok": "Dominant for: audio trends, micro-tutorials, emotional escalation formats. Short + native feeling.",
+    "instagram": "Reels > Carousels > Images for 2026. Carousels best for saves. Images losing ground fast.",
+    "threads": "8-10x reach per hour vs Instagram. 400M MAU. Positivity-rewarding algorithm. Text-first content thrives.",
+    "medium": "Long-form honest reviews with specific dollar amounts. Anti-hype framing gaining traction.",
+    "youtube": "Short-form (Shorts) for tutorials. Long-form for data breakdowns."
+  },
+  "priority_transformations_for_satyaxbt": [
+    {
+      "pattern_id": "gap-contrarian-reframe-x",
+      "transformation": "Gap reframe for Indonesian AI content: 'Kebanyakan orang belajar skill AI yang salah — ini yang beneran ngasilin duit'",
+      "why": "Underserved in Bahasa Indonesia. The contrarian angle cuts through saturated AI content."
+    },
+    {
+      "pattern_id": "skills-that-pay-tiered-list-x",
+      "transformation": "Tier list skill AI Indonesia: S-tier (yang bayar mahal) sampai C-tier (buang waktu)",
+      "why": "Tier list format + Indonesian context = high shareability."
+    },
+    {
+      "pattern_id": "quiet-ai-hustles-honest-earnings",
+      "transformation": "Honest side hustle test: 'Gue test 5 hustle AI — hasilnya nggak gila, tapi konsisten'",
+      "why": "Anti-hype positioning is contrarian in Indonesian AI content space."
+    },
+    {
+      "pattern_id": "tiktok-micro-tutorial-single-job",
+      "transformation": "Series of 30-second AI tutorials: one problem, one tool, one solution each",
+      "why": "Micro-tutorial format is proven on TikTok/Reels and underserved in Bahasa."
+    },
+    {
+      "pattern_id": "ai-one-person-billion-company-debate",
+      "transformation": "Solopreneur + AI limit: 'Satu orang bisa handle semuanya pakai AI? Sampai mana batasnya?'",
+      "why": "Directly relevant to Indonesian solopreneur/creator audience."
+    }
+  ]
+}

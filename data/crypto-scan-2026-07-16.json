@@ -1,0 +1,47 @@
+{
+  "scan_id": "crypto-scan-2026-07-16",
+  "scanned_at": "2026-07-16T08:20:00Z",
+  "sources": ["coindesk.com", "rekt.news", "news.bitcoin.com"],
+  "top_3": [
+    {
+      "rank": 1,
+      "category": "exploit",
+      "title": "Ostium $18M Oracle Exploit",
+      "what": "Hacker used Ostium's own price-reporting infrastructure to submit falsified future-dated oracle data, manufacturing fake trading profits and draining $18M. Part of ongoing oracle attack wave hitting DeFi.",
+      "deadline": "Ongoing — funds likely unrecoverable. Watch for related oracle protocols tightening security.",
+      "action": "Review exposure to oracle-dependent DeFi positions. Avoid protocols using manipulable price feeds without robust aggregation.",
+      "source_url": "https://www.coindesk.com/business/2026/07/15/ostium-suffers-usd18-million-exploit-as-oracle-attack-wave-continues-to-hit-defi"
+    },
+    {
+      "rank": 2,
+      "category": "institutional",
+      "title": "DTCC Tokenized Securities Go Live + Cantor/Securitize Blockchain IPOs",
+      "what": "DTCC executed first live production trades using tokenized securities — a major milestone for Wall Street blockchain adoption. Separately, Cantor Fitzgerald and Securitize are collaborating on blockchain-based IPOs, enabling onchain capital raising and tokenized securities issuance.",
+      "deadline": "Live now. Cantor/Securitize pipeline building through 2026.",
+      "action": "Monitor for RWA tokenization narratives. Potential content: how tokenized securities change retail access to IPOs. Track if Indonesian exchanges follow.",
+      "source_url": "https://www.coindesk.com/business/2026/07/15/dtcc-moves-tokenized-securities-into-live-trading-marking-a-milestone-for-wall-street-s-blockchain-push"
+    },
+    {
+      "rank": 3,
+      "category": "regulation",
+      "title": "US Senate Unanimously Opposes SBF Clemency; Trump Meeting on CLARITY Act Ethics",
+      "what": "Nonbinding resolution passed without objection after SBF requested clemency — contrast with Trump's previous pardons of CZ and Ulbricht. Separately, Trump expected to meet senators to resolve ethics concerns in the crypto market structure bill (CLARITY Act). South Korea also moving to classify crypto as national assets under 76-year-old law.",
+      "deadline": "CLARITY Act negotiation in final weeks of Senate runway. South Korea piloting tokenized government bonds next year.",
+      "action": "Content angle: contrasting US political narratives on crypto clemency. CLARITY Act outcome will shape US market structure for years. SK classification signals sovereign adoption trend.",
+      "source_urls": [
+        "https://www.coindesk.com/policy/2026/07/16/u-s-senate-unanimously-opposes-clemency-for-ftx-founder-sam-bankman-fried",
+        "https://www.coindesk.com/policy/2026/07/15/high-level-white-house-meeting-said-to-be-planned-to-hash-out-clarity-act-ethics-section"
+      ]
+    }
+  ],
+  "notable_mentions": [
+    "BonkDAO $19.3M governance attack — 2.9% turnout passed malicious proposal",
+    "Bonzo Finance $9.05M — Supra oracle accepted zeroed signatures on Hedera",
+    "BTC ~$65K after soft US inflation; Ether outperforming on BlackRock ETF inflows",
+    "Open USD stablecoin consortium threatens Circle's USDC margins per CoinShares",
+    "ZachXBT called hardware wallets 'complete garbage' — potential controversy content",
+    "Strategy (MSTR) $55B BTC position $9.9B underwater but holding with $3B cash reserve"
+  ],
+  "confidence": "medium",
+  "search_available": false
+}

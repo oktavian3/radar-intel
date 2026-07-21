@@ -1,0 +1,79 @@
+{
+  "viral-general": [
+    "https://www.bbc.com/news",
+    "https://www.bbc.com/news/world/asia",
+    "https://news.ycombinator.com/",
+    "https://finance.yahoo.com/",
+    "https://trends.google.com/trending/rss?geo=ID",
+    "https://trends.google.com/trending/rss?geo=US",
+    "https://www.liputan6.com/",
+    "https://www.detik.com/",
+    "https://www.cnnindonesia.com/",
+    "https://www.kompas.com/",
+    "https://www.theguardian.com/international",
+    "https://www.reddit.com/r/indonesia/hot.json",
+    "https://www.reddit.com/r/all/hot.json"
+  ],
+  "crypto": [
+    "https://www.coindesk.com/",
+    "https://blockworks.co/",
+    "https://rekt.news/",
+    "https://cointelegraph.com/",
+    "https://defillama.com/",
+    "https://www.prnewswire.com/news-releases/financial-services-latest.html",
+    "https://www.reddit.com/r/CryptoCurrency/hot.json",
+    "https://www.theblock.co/"
+  ],
+  "ai-tools": [
+    "https://www.theverge.com/ai-artificial-intelligence",
+    "https://techcrunch.com/category/artificial-intelligence/",
+    "https://github.com/trending",
+    "https://huggingface.co/papers",
+    "https://simonwillison.net/",
+    "https://news.ycombinator.com/",
+    "https://www.reddit.com/r/MachineLearning/hot.json",
+    "https://www.reddit.com/r/LocalLLaMA/hot.json",
+    "https://www.reddit.com/r/artificial/hot.json",
+    "https://www.producthunt.com/"
+  ],
+  "ai-money": [
+    "https://news.ycombinator.com/",
+    "https://www.theverge.com/ai-artificial-intelligence",
+    "https://techcrunch.com/category/artificial-intelligence/",
+    "https://www.reddit.com/r/beermoney/hot.json",
+    "https://www.reddit.com/r/sidehustle/hot.json",
+    "https://www.reddit.com/r/freelance/hot.json",
+    "https://www.reddit.com/r/digitalnomad/hot.json"
+  ],
+  "shitpost": [
+    "https://www.reddit.com/r/indonesia/hot.json",
+    "https://www.reddit.com/r/ProgrammerHumor/hot.json",
+    "https://www.reddit.com/r/webdev/hot.json",
+    "https://www.reddit.com/r/cryptocurrencymemes/hot.json",
+    "https://www.reddit.com/r/wallstreetbets/hot.json",
+    "https://knowyourmeme.com/",
+    "https://www.reddit.com/r/me_irl/hot.json",
+    "https://www.reddit.com/r/antiwork/hot.json",
+    "https://www.reddit.com/r/adultingmemes/hot.json",
+    "https://www.reddit.com/r/recruitinghell/hot.json"
+  ],
+  "social-pattern": [
+    "https://www.reddit.com/r/indonesia/hot.json",
+    "https://www.reddit.com/r/popular/hot.json",
+    "https://www.reddit.com/r/TheoryOfReddit/top.json",
+    "https://trends.google.com/trending/rss?geo=ID",
+    "https://trends.google.com/trending/rss?geo=US",
+    "https://www.reddit.com/r/CryptoCurrency/hot.json",
+    "https://www.reddit.com/r/ArtificialIntelligence/hot.json",
+    "https://www.reddit.com/r/careerguidance/hot.json",
+    "https://www.reddit.com/r/Entrepreneur/hot.json"
+  ],
+  "history": [
+    "https://en.wikipedia.org/wiki/Special:Random",
+    "https://www.reddit.com/r/todayilearned/hot.json",
+    "https://www.reddit.com/r/history/hot.json",
+    "https://www.reddit.com/r/InternetHistory/hot.json",
+    "https://www.reddit.com/r/Damnthatsinteresting/hot.json",
+    "https://www.reddit.com/r/ForgottenBookmarks/hot.json"
+  ]
+}

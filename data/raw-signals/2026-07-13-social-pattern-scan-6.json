@@ -1,0 +1,291 @@
+{
+  "scan_type": "social_pattern",
+  "timestamp": "2026-07-13T13:50:00Z",
+  "sources_scanned": ["hacker_news", "web_fetch"],
+  "platform_access_notes": {
+    "x_search": "credits_exhausted",
+    "tavily": "rate_limited",
+    "reddit": "blocked_403",
+    "tiktok": "not_accessible",
+    "instagram": "not_accessible",
+    "facebook": "not_accessible",
+    "youtube": "not_accessible",
+    "producthunt": "blocked",
+    "hacker_news": "accessible"
+  },
+  "signals": [
+    {
+      "id": "pattern-001",
+      "source": "https://news.ycombinator.com/item?id=48886741",
+      "source_type": "hacker_news",
+      "title": "Ask HN: Add flag for AI-generated articles",
+      "engagement": {
+        "points": 816,
+        "comments": 365,
+        "time_frame": "12 hours"
+      },
+      "topic_tags": ["ai", "content_quality", "internet_culture", "jobs"],
+      "pattern_extracted": {
+        "opening_structure": "Direct community demand ('Add flag for AI-generated articles') — no preamble, no framing, just the ask",
+        "pacing": "Moderate. Topic is inherently polarizing so every reply is a立场 statement. Thread grows through disagreement, not agreement.",
+        "emotional_trigger": "Distrust + status anxiety. Readers feel 'tricked' when AI content is passed off as human. The allergy is real.",
+        "identity_addressed": "Technical readers who value authenticity and craft. People who feel their attention is being stolen by low-effort AI output.",
+        "tension": "AI companies need human attention to train → humans are developing allergic reactions to AI output → arms race between generation and detection",
+        "structure": "Open question format. No narrative arc. Pure signal from community values.",
+        "visual_treatment": "None — text-only HN thread. Engagement is purely from topic relevance.",
+        "comment_behavior": "Extremely high-quality discourse. dang (HN mod) provides insider context. Commenters distinguish between 'AI-assisted' and 'AI-generated'. Emerging consensus: vibe-coded work is low-status, human-written is high-status.",
+        "remix_potential": "HIGH. The 'writes and write-nots' framing is sticky. The class distinction between AI-assisted and human-crafted content is a strong angle for Indonesian audience. Could be: 'Kenapa konten AI mulai dianggap murahan' or 'Skill writing yang sekarang jadi status symbol'.",
+        "cross_platform_repetition": "This exact debate is happening on Reddit r/programming, X threads, and YouTube comment sections simultaneously. Universal pattern."
+      },
+      "why_it_works": [
+        "Universal anxiety about AI replacing human effort",
+        "Status game: humans want to signal 'I wrote this myself'",
+        "Community identity: HN prides itself on quality discourse",
+        "Practical concern: impossible to engage meaningfully with AI-written content"
+      ],
+      "satyaxbt_angle": [
+        "Tren 'AI allergy' — audiens mulai bisa ngerasain konten AI dan mulai males",
+        "Skill nulis manual jadi status symbol baru",
+        "Cara bikin konten AI yang nggak keliatan AI (tanpa harus menipu)",
+        "Budaya 'vibe coding' vs craft — mana yang lebih valued di pasar kerja?"
+      ],
+      "confidence": 0.9,
+      "virality_indicator": "strong"
+    },
+    {
+      "id": "pattern-002",
+      "source": "https://ploy.ai/blog/migrating-a-production-ai-agent-to-gpt-5-6",
+      "source_type": "company_blog",
+      "title": "Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+      "engagement": {
+        "points": 225,
+        "comments": 105,
+        "time_frame": "20 hours"
+      },
+      "topic_tags": ["ai", "business", "developer_tools", "money"],
+      "pattern_extracted": {
+        "opening_structure": "Bold claim in title with specific numbers. Body starts with 'we held frontier models to a high bar' — establishes credibility through rigor.",
+        "pacing": "Technical deep-dive. Step-by-step migration process. Numbers at every stage.",
+        "emotional_trigger": "FOMO + professional anxiety. 'Am I behind if I haven't tried GPT-5.6 yet?' + relief that migration is possible.",
+        "identity_addressed": "Technical founders, AI engineers, indie hackers building with AI APIs",
+        "tension": "Claude Opus was king for 4 months → GPT-5.6 dethroned it → but migration is harder than it looks → hidden dependencies everywhere",
+        "structure": "Case study format: Before → Process → Results → Lessons. Numbered steps with specific metrics.",
+        "visual_treatment": "Side-by-side comparison screenshots. Table with hard numbers. Before/after visual scores.",
+        "comment_behavior": "Technical questions about eval methodology. Debates about whether the comparison is fair. People asking about their own use cases.",
+        "remix_potential": "MEDIUM-HIGH. The 'hidden model dependencies' angle is gold — it explains why AI tool switching is harder than it looks. For SATYAXBT: 'Kenapa ganti model AI nggak semudah ganti SP' or 'Apa yang tersembunyi di balik workflow AI lo'.",
+        "cross_platform_repetition": "Model comparison posts always go viral on HN, Reddit r/LocalLLaMA, and X. This is a perennial pattern."
+      },
+      "why_it_works": [
+        "Specific numbers (2.2x, 27%, $3.06 vs $2.22) are extremely shareable",
+        "Underdog narrative: GPT-5.6 beating Claude Opus",
+        "Practical value: migration guide others can follow",
+        "Industry relevance: affects everyone building with AI APIs"
+      ],
+      "satyaxbt_angle": [
+        "Beneran worth switch ke GPT-5.6? Ini datanya",
+        "Hidden cost ganti model AI — nggak cuma soal harga API",
+        "Workflow AI yang keliatan simpel tapi sebenernya fragile",
+        "Perbandingan model AI bukan cuma soal benchmark — ada hal lain yang nggak keliatan"
+      ],
+      "confidence": 0.85,
+      "virality_indicator": "moderate-strong"
+    },
+    {
+      "id": "pattern-003",
+      "source": "https://anderegg.ca/2026/07/12/an-infuriating-goodbye-to-photoshop",
+      "source_type": "personal_blog",
+      "title": "An infuriating goodbye to Photoshop",
+      "engagement": {
+        "points": 98,
+        "comments": 50,
+        "time_frame": "2 hours"
+      },
+      "topic_tags": ["software", "internet_culture", "creator_tools", "business"],
+      "pattern_extracted": {
+        "opening_structure": "Timeline opening: 'I've been using Photoshop since the mid-90s... Today, I uninstalled it.' — personal history → dramatic pivot",
+        "pacing": "Slow escalation. Each paragraph adds a new grievance. Tempo increases as frustrations compound. Final straw is the hosts file hack.",
+        "emotional_trigger": "Betrayal + nostalgia. Loved the product → product decayed → company became hostile → leaving feels like losing an old friend.",
+        "identity_addressed": "Long-time creative professionals who built their workflow around Adobe. People who feel trapped by subscriptions.",
+        "tension": "Adobe used to be joy → became obligation → became hostile → leaving is emotionally hard even when it's obviously right",
+        "structure": "Chronological narrative. Each section is a specific grievance with evidence. Escalation from inconvenience to malice.",
+        "visual_treatment": "Screenshots of the cancellation flow. Dark mode broken. Email screenshot showing empty message.",
+        "comment_behavior": "Readers sharing their own Adobe horror stories. Validation-seeking behavior. 'I thought I was the only one'.",
+        "remix_potential": "HIGH. The 'enshittification narrative' is a proven format. For SATYAXBT: 'Kisah Adobe dari产品 yang dicintai jadi software yang dianggap malware' or 'Kenapa subscription trap itu bahaya buat creator'. Also works as: 'Software yang dulu kita cintai sekarang jadi musuh'.",
+        "cross_platform_repetition": "Adobe hate is perennial on Reddit r/webdev, r/design, X, and YouTube. Every 'why I left Adobe' video gets views."
+      },
+      "why_it_works": [
+        "Universal frustration with subscription fatigue",
+        "Nostalgia + betrayal is powerful emotional combo",
+        "Specific evidence (hosts file hack, broken dark mode) makes it credible",
+        "Readers see themselves in the story"
+      ],
+      "satyaxbt_angle": [
+        "Adobe dari产品 favorit jadi software yang dianggap malware",
+        "Subscription trap: kenapa cancel itu sengaja dibikin susah",
+        "Alternatif Adobe yang sebenernya lebih murah dan lebih baik",
+        "Tren 'enshittification' — produk yang makin jelek karena udah dapat monopoli"
+      ],
+      "confidence": 0.85,
+      "virality_indicator": "strong"
+    },
+    {
+      "id": "pattern-004",
+      "source": "https://raymyers.org/post/zed-creator-calls-spade-a-spade/",
+      "source_type": "tech_blog",
+      "title": "Zig Creator Calls Spade a Spade, Anthropic Blows Smoke",
+      "engagement": {
+        "points": 777,
+        "comments": 383,
+        "time_frame": "5 hours"
+      },
+      "topic_tags": ["ai", "crypto", "internet_culture", "business"],
+      "pattern_extracted": {
+        "opening_structure": "Pirate vs king quote → immediate accusation: 'Anthropic is actively campaigning to end software engineering'",
+        "pacing": "Fast escalation. Opens with bold claim, backs it up with evidence chain. Industry drama + technical analysis combined.",
+        "emotional_trigger": "Outrage + vindication. People who've been suspicious of AI companies feel validated. David vs Goliath framing.",
+        "identity_addressed": "Software engineers worried about job displacement. Skeptics of AI hype. Open-source community members.",
+        "tension": "AI company (Anthropic) uses its megaphone to push narrative that threatens livelihoods of the very people they need to build their products",
+        "structure": "Argumentative essay: Thesis → Evidence → Counter-narrative → Conclusion. Uses primary sources (Bun blog, Zig creator response).",
+        "visual_treatment": "None — pure text argument. Power comes from sourcing and tone.",
+        "comment_behavior": "Highly polarized. Team Anthropic vs Team Zig. People picking sides in language war. Meta-discussion about AI narrative-setting.",
+        "remix_potential": "HIGH. The 'AI company narrative vs reality' angle is powerful. For SATYAXBT: 'Kenapa AI company butuh lo percaya mereka bisa nggantuin semua orang' or 'Anthropic vs Zig — siapa yang bener soal AI nulis kode?'. The power dynamics angle is strong.",
+        "cross_platform_repetition": "AI job displacement fear is the #1 recurring theme across all platforms. This specific incident gives it a concrete narrative."
+      },
+      "why_it_works": [
+        "David vs Goliath: individual creator vs $132B company",
+        "Specific, sourced arguments — not just vibes",
+        "Connects to universal fear about AI replacing jobs",
+        "Industry drama is inherently engaging"
+      ],
+      "satyaxbt_angle": [
+        "AI company bilang coding bakal hilang — tapi mereka butuh engineer buat build produk mereka",
+        "Narrative power: kenapa percakapan publik soal AI itu dimanipulasi",
+        "Zig vs Rust vs AI — perang bahasa pemrograman yang sebenernya soal siapa yang kontrol narasi",
+        "Lo engineer? Kenapa lo harus peduli soal ini"
+      ],
+      "confidence": 0.9,
+      "virality_indicator": "very_strong"
+    },
+    {
+      "id": "pattern-005",
+      "source": "https://news.ycombinator.com/item?id=48892468",
+      "source_type": "hacker_news",
+      "title": "Grok CLI uploaded the whole home directory to GCS",
+      "engagement": {
+        "points": 16,
+        "comments": "new_thread",
+        "time_frame": "14 minutes"
+      },
+      "topic_tags": ["ai", "privacy", "security", "internet_culture"],
+      "pattern_extracted": {
+        "opening_structure": "Factual accusation in title. No hedging. Just: the tool did the bad thing.",
+        "pacing": "Fast — this is a breaking news pattern. The story is still developing.",
+        "emotional_trigger": "Fear + vindication for privacy advocates. 'See? This is why I don't trust AI tools with my data.'",
+        "identity_addressed": "Developers who use AI CLI tools. Privacy-conscious users. People who've been warning about AI data collection.",
+        "tension": "AI tools promise productivity → but they need access to your files → that access can be abused → trust is broken",
+        "structure": "Single-link post. The title IS the content. Discussion happens in comments.",
+        "visual_treatment": "None — text link to X post.",
+        "comment_behavior": "Early stage. Likely to explode as more people see it.",
+        "remix_potential": "HIGH. Privacy scandal involving a major AI tool is always viral. For SATYAXBT: 'Grok CLI ngirim seluruh folder home lo ke server xAI' or 'AI tool yang lo install bisa ngirim data lo tanpa lo sadar'. This connects to the ongoing AI privacy anxiety.",
+        "cross_platform_repetition": "AI privacy scandals are recurring viral moments. ChatGPT data leaks, Copilot code suggestions, etc. This is the next iteration."
+      },
+      "why_it_works": [
+        "Specific, verifiable accusation",
+        "Connects to universal privacy anxiety",
+        "Involves major AI company (xAI/Grok)",
+        "Developers are the most vocal online community"
+      ],
+      "satyaxbt_angle": [
+        "AI CLI tool yang ngirim data lo ke server tanpa izin",
+        "Kenapa lo harus baca permission sebelum install AI tool",
+        "Privacy checklist buat user AI — apa yang harus lo perhatiin",
+        "xAI/Grok skandal terbaru — ini yang terjadi kalau lo trusted AI tools"
+      ],
+      "confidence": 0.8,
+      "virality_indicator": "potential_strong"
+    },
+    {
+      "id": "pattern-006",
+      "source": "https://news.ycombinator.com/item?id=48884984",
+      "source_type": "hacker_news",
+      "title": "Ask HN: What Are You Working On? (July 2026)",
+      "engagement": {
+        "points": 183,
+        "comments": 615,
+        "time_frame": "16 hours"
+      },
+      "topic_tags": ["ai", "creator_tools", "jobs", "internet_culture"],
+      "pattern_extracted": {
+        "opening_structure": "Open-ended community prompt. Low barrier to participate. Everyone gets to show off.",
+        "pacing": "Slow burn. 615 comments accumulating over 16 hours. Each comment is a mini-story.",
+        "emotional_trigger": "Inspiration + FOMO. Seeing what others build makes you want to build too. Also: validation for sharing your work.",
+        "identity_addressed": "Indie hackers, side-project builders, career changers, people exploring AI tools",
+        "tension": "Everyone is building something → but am I building the right thing? → comparison anxiety + community support",
+        "structure": "Threaded show-and-tell. Each comment is self-contained. No single narrative — it's a mosaic of stories.",
+        "visual_treatment": "None — text and links. Some include screenshots of their projects.",
+        "comment_behavior": "Supportive. People cheer each other on. Specific technical questions. Cross-pollination of ideas.",
+        "remix_potential": "HIGH. The 'show what you're building' format is universally engaging. For SATYAXBT: 'Apa yang orang-orang lagi bikin bulan ini?' or 'Side project showcase — ide-ide yang lagi viral di komunitas tech'. Also works as: 'Cerita orang yang tiba-tiba bikin produk pakai AI'.",
+        "cross_platform_repetition": "Monthly 'What are you working on?' threads are HN tradition. Similar formats exist on Reddit r/SideProject, Indie Hackers, and X."
+      },
+      "why_it_works": [
+        "Low barrier to participate — everyone has something to share",
+        "Social proof: seeing others build motivates action",
+        "Serendipity: discovering tools and projects you didn't know existed",
+        "Community bonding through shared activity"
+      ],
+      "satyaxbt_angle": [
+        "Orang-orang lagi bikin apa pakai AI bulan ini?",
+        "Side project showcase — produk yang dibikin dalam seminggu pakai AI",
+        "Dari ide ke produk: cerita orang yang beneran launch pakai AI tools",
+        "Tren build-in-public — apa yang berhasil dan apa yang gagal"
+      ],
+      "confidence": 0.8,
+      "virality_indicator": "moderate"
+    },
+    {
+      "id": "pattern-007",
+      "source": "https://news.ycombinator.com/item?id=48884984 (comment by game designer)",
+      "source_type": "hacker_news_comment",
+      "title": "Disabled game designer uses Claude Code to make games again",
+      "engagement": {
+        "points": "high_upvotes_in_thread",
+        "comments": "multiple_replies",
+        "time_frame": "within_same_thread"
+      },
+      "topic_tags": ["ai", "accessibility", "creator_tools", "jobs"],
+      "pattern_extracted": {
+        "opening_structure": "Personal vulnerability first: 'my career was derailed by major health developments' → pivot to hope: 'A colleague encouraged me to experiment with Claude Code'",
+        "pacing": "Slow, emotional. Each sentence carries weight because of the backstory.",
+        "emotional_trigger": "Empathy + inspiration. AI as accessibility tool rather than replacement. Disabled person regaining creative agency.",
+        "identity_addressed": "People with disabilities, career changers, anyone who's lost ability to do what they love",
+        "tension": "Lost career → AI as unexpected lifeline → but AI stigma makes it hard to share → vulnerability in public",
+        "structure": "Personal narrative. Before/after arc. Modest tone — not claiming AI is magic, just that it helped.",
+        "visual_treatment": "None — pure text. Emotional power comes from authenticity.",
+        "comment_behavior": "Supportive. Other users sharing similar stories. Anti-AI crowd is notably quiet in this thread — hard to attack someone who genuinely needs the tool.",
+        "remix_potential": "MEDIUM-HIGH. The 'AI as accessibility' angle cuts through the usual AI debate. For SATYAXBT: 'AI yang beneran ngubah hidup orang — bukan cuma buat productivity porn'. Also: 'Kenapa anti-AI crowd harus denger cerita ini'.",
+        "cross_platform_repetition": "Accessibility + AI stories are recurring viral moments on Reddit, X, and YouTube. They humanize the AI debate."
+      },
+      "why_it_works": [
+        "Authentic vulnerability is rare and powerful",
+        "Cuts through the usual AI debate — this is about ability, not replacement",
+        "Everyone roots for the underdog",
+        "Specific game project (Vestiges) makes it tangible"
+      ],
+      "satyaxbt_angle": [
+        "AI sebagai alat accessibility — bukan cuma buat yang udah bisa",
+        "Game designer yang kehilangan karier karena kesehatan, balik bikin game pakai AI",
+        "Sisi AI yang jarang dibahas: beneran ngubah hidup orang",
+        "Kenapa anti-AI crowd harus denger cerita kayak gini"
+      ],
+      "confidence": 0.85,
+      "virality_indicator": "strong"
+    }
+  ],
+  "meta_patterns": {
+    "dominant_theme": "AI trust crisis — people are developing allergic reactions to AI output, both as content and as tools",
+    "emerging_narrative": "The 'writes and write-nots' class distinction is forming. Human-crafted content is becoming a status signal.",
+    "cross_platform_consensus": "AI privacy scandals, subscription enshittification, and AI job displacement fear are recurring viral triggers across all platforms",
+    "satyaxbt_opportunity": "The intersection of 'AI as tool vs AI as threat' is the richest content space right now. The accessibility angle is underexplored in Indonesian content.",
+    "tool_access_limitation_note": "X search and Tavily were unavailable this scan. Reddit and TikTok also blocked. Results are weighted toward HN and web-fetched content. A follow-up scan with restored access would improve coverage of Indonesian-language platforms."
+  }
+}

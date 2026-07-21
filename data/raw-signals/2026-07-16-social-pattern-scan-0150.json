@@ -1,0 +1,259 @@
+{
+  "scan_id": "social-pattern-2026-07-16-0150",
+  "timestamp_utc": "2026-07-15T23:50:00Z",
+  "sources_accessed": ["X (via xai search)", "Hacker News", "Google News"],
+  "sources_failed": ["Tavily (quota)", "Reddit (403)", "Threads (no direct search)", "TikTok (no direct search)", "YouTube Trending (consent wall)", "Product Hunt (403)"],
+  "patterns": [
+    {
+      "id": "p1",
+      "platform": "X",
+      "format_name": "AI Salary Ladder / Career Hierarchy",
+      "example_notes": "@Akasheth_: prompt engineering = $100k, AI automations = $250k, AI agents = $500k, AI startup = $1M+",
+      "opening_structure": "Bold tiered list. 'Your X vs your Y' framing. Each line is a level + dollar amount.",
+      "pacing": "Vertical scroll, each tier builds tension toward the top. One line per level. No filler.",
+      "emotional_trigger": "FOMO + aspiration. Reader immediately maps themselves into a tier and feels behind.",
+      "identity_addressed": "Tech workers, self-taught learners, career switchers, people without CS degrees who want the AI money.",
+      "tension": "You are currently earning far below what you could be. The gap is your own inertia.",
+      "visual_treatment": "Plain text works. On visual platforms: ladder graphic, line chart, or screenshots of salary comparisons. Each tier could be a separate slide.",
+      "comment_behavior": "People argue about the numbers, add their own tiers, ask how to level up. Polls asking 'where are you now?' perform well.",
+      "remix_potential": "HIGH. Adapt for Indonesian context: gaji AI di Indonesia vs global. Or framework-agnostic: 'Your kemampuan AI vs gaji kamu 2027'. Replace dollar with IDR ranges. Add local platforms/roles.",
+      "why_it_worked": "Combines money (universal attention), hierarchy (measurable ego), and clear path to more. No fluff, just numbers and a ladder.",
+      "satya_transform": "Could be 'Kemampuan AI kamu vs Gaji kamu 2027 — version Indonesia'. Use local salary data (e.g., AI prompt engineer Rp xxx, AI automation engineer Rp xxx). Or apply same structure to crypto roles: 'Posisi crypto kamu vs earning kamu 2027'."
+    },
+    {
+      "id": "p2",
+      "platform": "X",
+      "format_name": "No-Degree Paycheck Brag",
+      "example_notes": "@novak7747: 'NO CS DEGREE. NO BOOTCAMP. NO COURSE. $200K/YEAR AS AN AI ENGINEER IN 2026.' followed by self-taught roadmap.",
+      "opening_structure": "Three capital-letter denials then the huge number. Establishes that traditional credentials are irrelevant.",
+      "pacing": "HOOK -> denials -> number -> proof/roadmap (thread). Each denial is a separate line for emphasis.",
+      "emotional_trigger": "Relief + hope + FOMO. The relief that you don't need formal education. The hope that you can still catch up. The FOMO that others are already doing it.",
+      "identity_addressed": "Self-taught developers, career switchers, people who feel left behind by formal education, Gen Z skeptical of college ROI.",
+      "tension": "The system (college/bootcamp industry) lied to you. The path is actually simpler and cheaper than they told you.",
+      "visual_treatment": "Screenshot of bank account or offer letter as proof. Or text-only with the roadmap as bullet thread.",
+      "comment_behavior": "People ask for specific resources, share their own no-degree success stories, skeptics saying 'you need a degree at FAANG'. High reply volume.",
+      "remix_potential": "HIGH. Adapted to Indonesian context: 'TIDAK KULIAH IT. TIDAK BOOTCAMP. TIDAK KURSUS. Gaji Rp xxx/bulan sebagai AI Engineer 2026.' With local resources (Dicoding, Progate, etc.).",
+      "why_it_worked": "The three denials plus the six-figure number is the formula. It directly attacks the credentialism narrative that holds people back. Every person who feels they 'missed the boat' on formal education is the target.",
+      "satya_transform": "Translate to Indonesian context but keep the specificity. Use real local salary mentions. Add local learning paths. Could also adapt for crypto: 'TIDAK KULIAH EKONOMI. TIDAK SERTIFIKASI. TIDAK MODAL BESAR. Hasil trading xxx di 2026.'"
+    },
+    {
+      "id": "p3",
+      "platform": "X",
+      "format_name": "AI Pay Gap / Skills Premium Brag",
+      "example_notes": "@narenpoy (PwC data): 'AI skills = $18,000 pay gap. Roles requiring AI skills now pay a 62% wage premium. Two skills is where the real jump happens.'",
+      "opening_structure": "Single bold data point in first line. Then supporting data. Then a counterintuitive insight (two skills > one).",
+      "pacing": "Data -> data -> surprising pivot. Short paragraphs, each with a number.",
+      "emotional_trigger": "Greed + urgency. The pay gap is immediate money left on the table. The 'two skills' insight creates a new action item.",
+      "identity_addressed": "People already in tech who aren't sure if AI skills matter. Undecided professionals who need data to justify learning.",
+      "tension": "You're losing money every month you don't have AI skills. Your colleague with the same job + one AI skill earns more.",
+      "visual_treatment": "Data visualization of the pay gap. Comparison chart. Before/after salary bar.",
+      "comment_behavior": "People argue about the data source, share their own salary jumps after adding AI skills, ask which second skill to pick.",
+      "remix_potential": "MEDIUM. Works best with actual data. If no original data, use known benchmarks. Apply to crypto skills premium: 'Gaji dengan skill Web3 vs tanpa — selisihnya Rp xxx.'",
+      "why_it_worked": "Third-party data (PwC) gives credibility. The 'two skills' pivot is unexpected and actionable. Concrete number ($18K) is memorable.",
+      "satya_transform": "Use available data on AI salary premium in Indonesia/Asia. Or create an original survey-based version. 'Kamu pikir skill AI cuma bonus? Data bilang: 62% premium gaji.'"
+    },
+    {
+      "id": "p4",
+      "platform": "X",
+      "format_name": "Career Level-Up Flex (with video/photo)",
+      "example_notes": "@TechBaeAsh: 'New Job. 🤗 New Title. 😮‍💨 New money. 🤑 Allow me to re-introduce myself: SENIOR AI PROJECT MANAGER ASH. 🎉' with celebratory video.",
+      "opening_structure": "Three line fragments with emojis. Each fragment is a win. Then the big reveal (title + name).",
+      "pacing": "Staccato. Emoji as punctuation. Short, fast, celebratory.",
+      "emotional_trigger": "Aspiration + celebration. The viewer imagines themselves making a similar announcement.",
+      "identity_addressed": "Young professionals, career climbers, people who want public recognition of their growth. Especially women and minorities in tech who want representation.",
+      "tension": "Low tension — this is pure celebration. The implicit tension is 'I made it, you can too.'",
+      "visual_treatment": "Video of the person reacting to the news, or photo of themselves with the offer letter/company swag. Personal face is critical.",
+      "comment_behavior": "Congratulatory. People ask how they got the role, share their own similar wins. Very positive engagement. Brands join to congratulate too.",
+      "remix_potential": "MEDIUM but format-dependent. Needs genuine career news. Can be adapted as milestone announcement format for crypto wins, business launches, or audience member spotlights.",
+      "why_it_worked": "Authentic celebration. The three-fragment structure + emoji + title reveal creates a mini-narrative arc. Video adds human connection.",
+      "satya_transform": "Can use as a format for announcing audience success stories: 'Client baru. 🤝 Fee baru. 💸 Hidup baru. 🏆 Allow me to reintroduce: Mas Budi, FREELANCE AI CONSULTANT.' Or personal milestone format for SATYAXBT own announcements."
+    },
+    {
+      "id": "p5",
+      "platform": "X",
+      "format_name": "Side Hustle Blueprint (numbered actions with price tags)",
+      "example_notes": "@hashin: AI agents for local biz $500-1.5k/build, AI SEO retainers $2k-10k/mo. 'Building beats prompting.'",
+      "opening_structure": "Specific dollar numbers attached to specific actions. Each line is 'X service = $Y revenue'. Thesis statement at end.",
+      "pacing": "List format, one service per line. Fast. No explanation, just price and action.",
+      "emotional_trigger": "Greed + clarity. The specific dollar amounts make the opportunity feel real and attainable.",
+      "identity_addressed": "Freelancers, side hustlers, people who want to quit their jobs. Technical but not necessarily employed in tech.",
+      "tension": "You're spending time on low-value AI activities (prompting) when high-value work (building) is available.",
+      "visual_treatment": "Clean list. Could be a screenshot of Notion/notes. Or a carousel with one service per slide.",
+      "comment_behavior": "People ask for details on each service, share their own rates, debate whether prices are realistic. Very actionable DMs.",
+      "remix_potential": "HIGH. Translate to Indonesian market with local pricing (IDR). Replace services with what works locally: bikin AI chatbot UMKM, SEO automation, AI content bulk untuk bisnis lokal.",
+      "why_it_worked": "Specific numbers create credibility. Action-oriented (not theory). The 'building beats prompting' thesis is a strong, memorable tagline.",
+      "satya_transform": "Adaptasi untuk Indonesia: '5 side hustle AI 2026 dengan tarif Indonesia.' Ganti dollarnya ke IDR. Contoh: bikinin AI chatbot toko online Rp 3-7jt, SEO automation retainer Rp 5-15jt/bulan."
+    },
+    {
+      "id": "p6",
+      "platform": "X",
+      "format_name": "Crypto 'You Missed Everything' List",
+      "example_notes": "Long list format: 'it's okay bro, you've only missed [20+ coins/NFTs].' Ends with emoji dump. 1.6K+ likes observed.",
+      "opening_structure": "'it's okay bro, you've only missed' — the sarcastic reassurance immediately signals a long list incoming.",
+      "pacing": "Single long list, comma-separated or line-separated. The length IS the joke. Longer = more viral.",
+      "emotional_trigger": "Humor + regret + FOMO. The list is so absurdly long it becomes funny. The pain of missing everything is softened by humor.",
+      "identity_addressed": "Crypto degens, latecomers, people who watched from the sidelines. Anyone who didn't ape into every narrative.",
+      "tension": "Humor masking genuine regret. The tension between 'it's okay bro' (comfort) and the brutal length of the list (reality).",
+      "visual_treatment": "Text-only on X. For video: rapid scroll of coin logos/tickers with 'it's okay bro' voiceover. For carousel: one era per slide.",
+      "comment_behavior": "People tag friends to shame them. People add coins they think were missed. Debates about which coins were actually good. High retweet for the humor.",
+      "remix_potential": "HIGH. Adapt for any FOMO-heavy topic. AI models missed: 'it's okay bro, you've only missed GPT-3, Midjourney, Stable Diffusion, Claude, Gemini, Sora, Devin...' Or creator trends missed. Or even Indonesian crypto cycles.",
+      "why_it_worked": "The long list is shareable because it makes people feel seen. The 'it's okay bro' framing is ironic comfort. Everyone who's been in crypto knows the pain of watching things they didn't buy.",
+      "satya_transform": "Versi Indonesia: 'Santai aja bro, lo cuma ketinggalan [20+ koin Indonesia yang udah pump dan dump].' Or for AI: 'Santai aja, lo cuma ketinggalan 15 tools AI yang udah bikin orang kaya.'"
+    },
+    {
+      "id": "p7",
+      "platform": "X",
+      "format_name": "Crypto Timeline / 'Every Cycle Changes Lives'",
+      "example_notes": "'15 years ago, Bitcoin was $1. 9 years ago, Ethereum was $10. 6 years ago, Solana was $1. Every cycle changes the lives of those who get in early.'",
+      "opening_structure": "Series of time + price statements. Each line: '[X] years ago, [asset] was $[price].' Builds relentlessly.",
+      "pacing": "Short, rhythmic lines. Each one hits harder because the time gap shrinks (15y, 9y, 6y, 5y, 3y...). The accelerating pace creates urgency.",
+      "emotional_trigger": "Regret + FOMO + hope. Regret for the past. Hope that the NEXT cycle will be the same pattern.",
+      "identity_addressed": "Crypto investors, latecomers, people waiting for the 'right time.' Anyone who thinks they've missed the crypto boat entirely.",
+      "tension": "You missed all of these. But notice the pattern: every cycle creates new millionaires. You can still be early for THIS cycle.",
+      "visual_treatment": "Text thread on X. Video: flash each year/price on screen with a ticking clock sound. Carousel: one slide per era.",
+      "comment_behavior": "People add their own 'I remember when...' stories. People argue 'but this cycle is different.' High engagement from both believers and skeptics.",
+      "remix_potential": "HIGH. Adapt for any asset class. For AI: '5 years ago, GPT-3 was a research paper. 3 years ago, Midjourney was a beta. 1 year ago, Devin coded its first app. Every AI cycle changes the lives of those who build early.'",
+      "why_it_worked": "The pattern recognition is seductive. The shrinking time gaps make the future feel imminent. The 'cycle' framing gives hope to latecomers.",
+      "satya_transform": "Versi Indonesia dengan aset crypto lokal atau AI timeline lokal. '3 tahun lalu ChatGPT masih teks doang. 2 tahun lalu Sora dibuat. Tahun lalu AI agent mulai gantian freelancer. Siklus AI selalu ngubah hidup orang yang gercep.'"
+    },
+    {
+      "id": "p8",
+      "platform": "X",
+      "format_name": "Crypto 'Which Happens First?' Poll",
+      "example_notes": "Poll format: '$BTC: $150,000, $ETH: $10,000, $SOL: $500, etc. Which of these happens first?'",
+      "opening_structure": "Leading question with 3-4 specific price targets. Each is ambitious but within belief range.",
+      "pacing": "One question, 3-4 options. Quick engagement. No long explanation needed.",
+      "emotional_trigger": "Opinion validation + gambling instinct. People want to be right about a prediction. The poll feels like placing a bet without risk.",
+      "identity_addressed": "Crypto holders of each asset. Tribal loyalty makes people vote for their bag.",
+      "tension": "Which asset moon first? Tribal competition between communities (BTC maxis vs ETH maxis vs SOL bros).",
+      "visual_treatment": "X poll feature. For other platforms: simple question with emoji reactions as voting.",
+      "comment_behavior": "People campaign for their pick in replies. People add 'none of the above' or 'all of them.' High engagement because everyone has an opinion.",
+      "remix_potential": "HIGH. Works for any prediction topic. AI: 'Which AI company hits $1T first?' Creator: 'Which platform pays creators best in 2027?' Career: 'Which skill gives biggest raise in 2027?'",
+      "why_it_worked": "Polls always get engagement because they're low-friction. Adding specific numbers make it feel like a prediction market. Tribal loyalty drives replies.",
+      "satya_transform": "Versi Indonesia: 'Menurut lo, mana yang terjadi duluan? Bitcoin $200jt IDR, Ethereum $15jt IDR, atau Solana $7jt IDR?' Or for AI: 'Tool AI mana yang paling gedein penghasilan lo tahun depan?'"
+    },
+    {
+      "id": "p9",
+      "platform": "X",
+      "format_name": "History Business Thread (Story + Lesson pattern)",
+      "example_notes": "Amazon origin story in 9 parts: Bezos quitting hedge fund -> skepticism -> $511k first year -> 95% crash -> $2T today. Lesson: ignore noise, bet long game.",
+      "opening_structure": "'In [year], [nobody] did [thing that seemed crazy].' The contrast between past perception and present reality.",
+      "pacing": "Numbered thread: 1/ to 9/. Each card is one dramatic beat. Cliffhanger structure: each step ends with skepticism or failure, then the next step shows the comeback.",
+      "emotional_trigger": "Hope + superiority. Hope: if Bezos survived 95% crash, my problems are manageable. Superiority: we know how the story ends, we're in on the secret.",
+      "identity_addressed": "Entrepreneurs, investors, builders facing doubters. Anyone who feels like their current project is being laughed at.",
+      "tension": "At each step, the rational choice was to quit. The tension is whether Bezos will quit or persist. We know he doesn't, but the re-telling makes us feel the uncertainty.",
+      "visual_treatment": "Text thread works. For video: narration over archival photos/footage of each era. One visual per timestamp.",
+      "comment_behavior": "People add their own Bezos/Amazon stories. People argue about whether the lesson applies today. High save/bookmark rate for the 'thread to keep.'",
+      "remix_potential": "HIGH. Endless source material. Apply same structure to: Netflix (DVD -> streaming -> content), Nintendo (playing cards -> video games), Gojek (call center -> super app), or any Indonesian startup story.",
+      "why_it_worked": "The structure is a classic hero's journey compressed into 9 tweets. Each step has tension and resolution. The ending lesson makes it feel useful, not just entertainment.",
+      "satya_transform": "Cerita startup Indonesia dengan format yang sama. Gojek: '2010: Nadiem Makarim quit McKinsey untuk bikin ojol panggil. Semua orang bilang: ojek? lewat hape?' Or cerita crypto local: '2017: [orang Indonesia] beli Bitcoin Rp 5jt. Semua ketawa. 2024:'"
+    },
+    {
+      "id": "p10",
+      "platform": "X (Threads meta-discussion)",
+      "format_name": "Creator Economy Reality Check / Anti-Viral Hot Take",
+      "example_notes": "Threads meta in 2026: 'One viral spike gets you temporary attention; loyalty and community impact get you the sustainable bag.' 'The old make $10k in 30 days thread formula is dead.'",
+      "opening_structure": "Counterintuitive claim that contradicts common advice. Uses authority of someone who's been there.",
+      "pacing": "Assertion -> supporting observation -> call to action. Short, punchy, confident.",
+      "emotional_trigger": "Relief + fear. Relief: you don't need to chase viral. Fear: your current strategy is outdated.",
+      "identity_addressed": "Creators exhausted by the algorithm, burned out from multi-platform posting, tired of chasing vanity metrics.",
+      "tension": "The advice everyone gives you (go viral, grow fast, repost everywhere) is wrong. The real path (community, trust, native content) is harder but more sustainable.",
+      "visual_treatment": "Text-dominant. Could be a carousel with one myth-buster per slide.",
+      "comment_behavior": "Lots of agreement from other creators. People share their own burnout stories. The counter-argument is 'viral still matters for discovery.'",
+      "remix_potential": "MEDIUM. Works best when positioned as contrarian insight from experience. Can be adapted as local creator market commentary.",
+      "why_it_worked": "Creator burnout is real and growing. The anti-viral hot take resonates because it validates the exhaustion. It also positions the author as wise and above the fray.",
+      "satya_transform": "Versi SATYAXBT: give a genuine perspective on what works in the Indonesian creator economy vs the copy-paste American advice. 'Lo pusing ngejar viral? Sama. Tapi selama setahun ini gue liat pola beda.'"
+    },
+    {
+      "id": "p11",
+      "platform": "Hacker News",
+      "format_name": "Open Source Project Launch (with controversy angle)",
+      "example_notes": "'Linus Torvalds: Linux is not one of those anti-AI projects' — controversial political/tech stance from an authority figure.",
+      "opening_structure": "Quote from well-known figure making a controversial or definitive statement about a current debate.",
+      "pacing": "Single strong quote as headline. Comments do the work.",
+      "emotional_trigger": "Tribal alignment. People who agree share to signal their position. People who disagree engage to argue.",
+      "identity_addressed": "Tech community split on AI. People who want permission to use AI in open source vs those who oppose it.",
+      "tension": "Linux is the ultimate open source project. If Linus says it's pro-AI, that creates tension for the anti-AI faction in open source.",
+      "visual_treatment": "The quote itself is the content. Screenshot of the email or clean typography on solid background.",
+      "comment_behavior": "Highly polarized. Long technical discussions. References to previous Linus rants. HN culture: high-effort comments, low tolerance for low-effort takes.",
+      "remix_potential": "LOW for direct adaptation (needs authority figure). MEDIUM for format: find controversial industry quote, frame as 'X said Y about Z — do you agree?'",
+      "why_it_worked": "Linus is a legendary figure. The AI debate in open source is active. A strong position from an authority creates signal for both sides.",
+      "satya_transform": "Find locally relevant authority quote about AI/crypto in Indonesia. 'Menurut [figur], AI bukan ancaman buat developer Indonesia — ini peluang.' Use the 'authority quote + debate' format."
+    },
+    {
+      "id": "p12",
+      "platform": "X",
+      "format_name": "AI Skills Hierarchy (Pyramid Format)",
+      "example_notes": "Multiple versions: from 'prompt engineering to AI startup' ladder. Also 'AI Engineer $200-350K' skill lists (LLMs, RAG, MLOps, Vector DBs, LangChain).",
+      "opening_structure": "Vertical list or pyramid. Bottom = low skill/earnings, top = high skill/earnings. OR horizontal list of skills with price tags.",
+      "pacing": "Scan-friendly. Each level is a line. No explanation beyond the tier name.",
+      "emotional_trigger": "Clear path to more money. The hierarchy creates a sense of progression. You know exactly where you are and what to learn next.",
+      "identity_addressed": "Technical learners who want a roadmap. Self-taught developers overwhelmed by too many AI tools.",
+      "tension": "You're at the bottom of the pyramid. Everyone above you earns more. The path is clear but requires work.",
+      "visual_treatment": "Pyramid graphic for visual platforms. Plain text works on X. Carousel: one tier per slide with what you need to learn.",
+      "comment_behavior": "People debate the pyramid order. People at higher tiers flex. People ask 'how do I get from tier 2 to tier 3?' Very mentor-mentee dynamic.",
+      "remix_potential": "HIGH. Framework applies to anything: crypto skills pyramid, creator income pyramid, YouTube growth stages, etc.",
+      "why_it_worked": "People love clear progression systems (see: gaming XP, belt ranks, job titles). The AI hierarchy gives order to an overwhelming landscape.",
+      "satya_transform": "Create Indonesia-specific AI skill pyramid with IDR ranges. Or crypto skill pyramid: 'Trader -> Analyst -> Builder -> Founder.' Or content creator pyramid: 'Pemula -> Konsisten -> Monetisasi -> Bisnis.'"
+    }
+  ],
+  "cross_platform_trends": [
+    {
+      "trend": "Money as universal hook",
+      "detail": "Every high-engagement format across platforms uses specific numbers (salary, price, revenue, gap). Abstract 'you can earn' doesn't work. '$200K', '$18K gap', '$500/build' does.",
+      "satya_implication": "Always attach a number to every claim. IDR or USD. Specific beats vague."
+    },
+    {
+      "trend": "Hierarchy/pyramid/ladder formats dominate",
+      "detail": "Multiple viral posts use tiered lists: from low to high earnings, from beginner to expert, from free to premium. The format works because it gives the reader a self-diagnostic tool.",
+      "satya_implication": "Ladder content is predictable but effective. One 'X skill vs Y earnings' post per week is sustainable."
+    },
+    {
+      "trend": "Contrarian hot takes are rising",
+      "detail": "Audiences are tired of formulaic 'make $10K in 30 days' content. Contrarian takes ('that advice is dead, here's what actually works') get stronger engagement because they feel more authentic.",
+      "satya_implication": "Mix in genuine counter-advice. 'Everybody bilang lo harus X. Gue coba, dan gue sadar itu bullshit. Ini yang beneran works.'"
+    },
+    {
+      "trend": "Authentic level-up flex with face",
+      "detail": "The most viral career posts feature real people showing real results (new job, new title, new money) with video/photo. Abstract advice posts have lower engagement than personal victory posts.",
+      "satya_implication": "Personal wins, audience spotlight, or case studies with real people > generic advice. Format: 'Dulu X, sekarang Y. Ini yang gua lakukan.'"
+    },
+    {
+      "trend": "History as pattern recognition",
+      "detail": "Past success stories framed as predictable patterns ('every cycle changes lives') are powerful because they suggest future opportunities without making explicit predictions.",
+      "satya_implication": "Indonesian business/crypto history stories work. 'Ini yang terjadi 5 tahun lalu. Lihat polanya. Sekarang terjadi lagi dengan AI.'"
+    },
+    {
+      "trend": "Polls and questions drive reply count",
+      "detail": "X polls and open-ended questions generate disproportionate engagement. The 'which happens first' crypto poll format consistently gets 5-10x more replies than statement posts.",
+      "satya_implication": "One poll post per batch. Topics: prediction polls, skill polls, opinion polls."
+    }
+  ],
+  "medium_confidence_patterns": [
+    {
+      "id": "bonus_1",
+      "platform": "YouTube Shorts / TikTok (inferred)",
+      "format": "Visual Tutorial / Before-After AI Demo",
+      "notes": "Inferred pattern from web signals: 'I used AI to [do X in Y time] — here's the result.' Short, fast-paced demo. Strong because it shows output, not theory.",
+      "satya_transform": "30-60 detik video: layar split, 'ini manual (3 jam)' vs 'ini pake AI (5 menit)'. Hasilnya sama? Lebih bagus pake AI."
+    },
+    {
+      "id": "bonus_2",
+      "platform": "Threads (inferred)",
+      "format": "Unpopular Opinion / Mic Drop",
+      "notes": "'Unpopular opinion: [counterintuitive take about creator life/industry].' Short, authoritative. Drives replies from both supporters and antagonists.",
+      "satya_transform": "'Hot take: lo gak perlu tool AI mahal-mahal. Ini 3 yang gratis dan hasilnya sama.' Pair with a confident tone."
+    },
+    {
+      "id": "bonus_3",
+      "platform": "Multi-platform",
+      "format": "The 'I Wish I Knew Earlier' Retrospective",
+      "notes": "'5 things I wish I knew before starting [X].' Relatable regret + actionable advice. Works because it positions the author as experienced and humble.",
+      "satya_transform": "'5 hal yang gue sesali sebagai content creator AI tahun pertama (dan gue harap lo gak ngulangin).'"
+    }
+  ],
+  "tools_used": "x_search (X), web_fetch (HN), Google News (TikTok attempt)",
+  "tools_quota_exhausted": "Tavily web search, Reddit API, Product Hunt, YouTube Trending (consent wall)",
+  "data_confidence": "HIGH for X patterns (direct search results with engagement data). MEDIUM for HN. LOW for TikTok/YouTube/Treads (inferred from secondary signals).",
+  "note": "This scan ran without web search quota. X search covered the most ground. TikTok and YouTube patterns are inferred from cross-platform trends and general knowledge."
+}

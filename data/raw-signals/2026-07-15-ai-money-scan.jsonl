@@ -1,0 +1,83 @@
+{"scan_id":"b17857a0-c804-4fa6-a4b7-c48d0b32e4cf","type":"ai-money-scan","timestamp":"2026-07-15T14:15:00Z","timezone":"Asia/Jakarta","categories":["ugc","faceless-content","automation-services","digital-products","micro-saas"],"items":[
+{
+"category":"ugc",
+"title":"UGC Creator — Paid Brand Collaborations",
+"buyer":"DTC brands, agencies, e-commerce stores",
+"deliverable":"Authentic-style short videos (15-60s) for ads, organic social, reviews. Per-video: $150-500. Top creators charge $500-2,000/video for tech/niche.",
+"stack":"iPhone or mirrorless camera, CapCut/DaVinci Resolve, basic lighting, script tools (ChatGPT for ideas), Google Sheets for CRM",
+"path":"1. Build portfolio of 5-10 spec videos in a niche (beauty, tech, lifestyle, wellness) → 2. Cold pitch via IG DM or email (list of 50-100 brands/week) → 3. Charge $150-300/video initially → 4. Increase rates as testimonials roll in → 5. Scale via agency or referral network",
+"evidence":[
+{"source":"@jennamediaco on X","claim":"$12k profit in a slow month, previously $3k/mo doing social media management","url":"https://x.com/jennamediaco/status/2070161123249095034"},
+{"source":"@spwfeijen on X","claim":"$16k in one month from 40 videos, no face, no camera, using AI tools","url":"https://x.com/spwfeijen/status/2069749085360267369"},
+{"source":"@ugcninja1 on X","claim":"Top creator filmed 823 videos for $83k total; top 10 all produced 300+ videos","url":"https://x.com/ugcninja1/status/2077364564903997506"},
+{"source":"@creativelymiche on X","claim":"Average per-video rate $150-212 (~Rp 2.5-3.5M)","url":"https://x.com/creativelymiche/status/2077140240511250698"}
+],
+"realistic_range":"$1k-5k/mo (beginner), $5k-15k/mo (mid-level), $15k-80k+/mo (top volume)",
+"note":"Volume correlates with earnings. AI tools reduce production time. Slow months exist — diversification (affiliates, courses) stabilizes income."
+},
+{
+"category":"faceless-content",
+"title":"Faceless YouTube Channel — AI-Generated Content",
+"buyer":"YouTube AdSense, affiliate networks, digital product sellers",
+"deliverable":"Long-form narrated videos (12-18 min) using stock footage, AI voiceover, and AI scripting. Revenue via AdSense RPM ($2-15/1k views depending on niche) + affiliates.",
+"stack":"ChatGPT/Claude (script), ElevenLabs/Murf (voiceover), CapCut/Premiere Pro (edit), Canva (thumbnails), Pixabay/Pexels (stock footage), TubeBuddy (SEO)",
+"path":"1. Pick high-RPM niche (AI tools, personal finance, business, tech reviews) → 2. Script with ChatGPT, voiceover with AI TTS, edit with CapCut → 3. Upload 2-3x/week for 3-6 months → 4. Apply for YPP at 1k subs + 4k watch hours → 5. Add affiliate links + sell digital products to multiply revenue",
+"evidence":[
+{"source":"@AngelNwoha on X","claim":"Hit YPP (1k subs + 4k watch hours) in 35 days starting June 2026","url":"https://x.com/AngelNwoha/status/2075611413255438460"},
+{"source":"@illeggaa on X","claim":"$12k in a single month from automated faceless channel","url":"https://x.com/illeggaa/status/2076532135934968265"},
+{"source":"@Adam_DelDuca on X","claim":"Faceless channel earning $77k+/month","url":"https://x.com/Adam_DelDuca/status/2006697626335383789"},
+{"source":"@ishankh4n on X","claim":"Realistic $10k/mo sustainable revenue takes 12-24 months, not 90 days","url":"https://x.com/ishankh4n/status/2074921744469827744"}
+],
+"realistic_range":"$0-500/mo (first 6 months), $2k-10k/mo (6-18 months), $10k-77k+/mo (top performers)",
+"note":"High RPM niches critical (finance/business > entertainment). '10k in 90 days' is marketing BS. AI shorts = saturation, low RPM. Longer = better ad revenue. Risk: algorithm changes, saturation with AI slop."
+},
+{
+"category":"automation-services",
+"title":"AI Automation Agency — Business Process Automation",
+"buyer":"SMEs, construction, logistics, healthcare, legal firms (low AI expertise, cash-rich)",
+"deliverable":"Narrow-scope AI agents: invoice auditing, CRM automation, lead response, reporting dashboards. Fixed monthly retainer ($1k-5k/mo) or outcome-based pricing.",
+"stack":"ChatGPT Enterprise/API, Make/Zapier (workflow), Airtable/Google Sheets (data layer), custom GPTs, voice agents (Retell/Vapi), Slack/WhatsApp (delivery)",
+"path":"1. Pick one boring industry (construction, logistics, medical billing) → 2. Interview 10 business owners → 3. Automate one painful manual task → 4. Charge $2k-5k/mo retainer → 5. Reuse 80% of build across clients → 6. Scale to 10-20 clients solo with AI agents handling delivery",
+"evidence":[
+{"source":"@stretchcloud on X","claim":"Invoice auditing automation for construction: $45k errors found, $1,800 ChatGPT cost = 25x ROI","url":"https://x.com/stretchcloud/status/2077292078258655347"},
+{"source":"@aryanXmahajan on X","claim":"Replaced $500k/year team with 23 AI agents across 4 businesses, zero employees, 7-figure revenue","url":"https://x.com/aryanXmahajan/status/2041266308512448848"},
+{"source":"@cantguardkenzo on X","claim":"18 months: $5.1M revenue, 64% drop in delivery costs, 96% retention, workload 85→28 hrs/week","url":"https://x.com/cantguardkenzo/status/2076235967640248407"},
+{"source":"@PatrickSargis on X","claim":"AI agents automated 80-90% of tasks after one onboarding call, $2.1M additional cash collected in 6 months","url":"https://x.com/PatrickSargis/status/1882162764866630041"}
+],
+"realistic_range":"$2k-5k/mo per client retainer. Solo agency with 5-10 clients = $10k-50k/mo. Construction/industrial pays more than marketing.",
+"note":"Narrow, permission-constrained agents win enterprise trust. Human-in-the-loop mandatory for compliance. Boring industries pay best. Outcome-based pricing ($ per error found) scales faster than hourly."
+},
+{
+"category":"digital-products",
+"title":"AI Prompt Packs & Notion Templates — Digital Product Store",
+"buyer":"Freelancers, solopreneurs, productivity enthusiasts, small teams",
+"deliverable":"Curated AI prompt libraries, Notion dashboards, Canva templates, Excel automations. Priced $9-49 for single products, $47-197 for bundles.",
+"stack":"ChatGPT/Grok/Midjourney (create prompts), Notion (templates), Canva/Figma (design), Gumroad (storefront + delivery), X/Twitter (promotion), ConvertKit (email)",
+"path":"1. Spot a specific need (e.g., 'Grok prompts for real estate agents') → 2. Create 50-100 prompts using AI → 3. Package as PDF + Notion link → 4. List on Gumroad for $9-29 → 5. Post free value threads on X → 6. Bundle products for $47-97 → 7. Iterate based on sales data",
+"evidence":[
+{"source":"@ZoeyParker33194 on X","claim":"$1,340 in 9 days from first Grok AI prompt pack on Gumroad, zero followers","url":"https://x.com/ZoeyParker33194/status/2070944753571827742"},
+{"source":"@Lummox_eth on X","claim":"$18,200 total over 12 months (5 products): prompt packs $6,840, Notion templates $1,830","url":"https://x.com/Lummox_eth/status/2061500243771105787"},
+{"source":"@LakwadNotion on X","claim":"$982.95 from 279 Notion template sales after 1 year","url":"https://x.com/LakwadNotion/status/2076614906770792833"},
+{"source":"@Tech_Rose1 on X","claim":"$340 last month from AI prompts + templates ($19-49 pricing, built in a weekend)","url":"https://x.com/Tech_Rose1/status/2076661571674378457"}
+],
+"realistic_range":"$0-500/mo (most beginners, 93% earn <$200 total), $1k-5k/mo (consistent creators after 6-12 months), $10k+/mo (compound over years, Framer template sellers top $30k/mo)",
+"note":"Low barrier to entry = high competition. Niche specificity beats generic. AI now handles creation + copywriting. 'Passive income' requires upfront creation + ongoing marketing. 93% make under $200 total — selection bias on survivor stories."
+},
+{
+"category":"micro-saas",
+"title":"Micro SaaS — Solo-Founded Niche Software",
+"buyer":"Small businesses, professionals, niche B2B/B2C audiences with specific pain points",
+"deliverable":"Simple software tool/API solving one narrow problem. Subscription $9-99/mo. High margins (70-90%). No team required.",
+"stack":"Bolt.new/Lovable (rapid prototyping), Next.js + Supabase (full-stack), Stripe (billing), Vercel/Railway (hosting), Tailwind (UI), X/ProductHunt (launch), GitHub Copilot/Aider (coding)",
+"path":"1. Find painful niche problem (B2B better > B2C) → 2. Build MVP in 1-2 weeks with AI coding tools → 3. Launch on Product Hunt + X → 4. Charge $9-49/mo → 5. Iterate based on 10-20 paying customers → 6. Double down if retention >80% → 7. Kill losers fast, keep winners",
+"evidence":[
+{"source":"@ridark_eth on X","claim":"Tibo Louis-Lucas runs 5+ small AI products solo → $1M+/month total. Kills losers, keeps winners.","url":"https://x.com/ridark_eth/status/2068120584047804649"},
+{"source":"@alexcooldev on X","claim":"$44.5K in June 2026 from B2C mobile + AI apps, all solo and organic","url":"https://x.com/alexcooldev/status/2072034523592970364"},
+{"source":"@kedytcom on X","claim":"$17.3K/month while keeping a day job — 25+ apps shipped solo","url":"https://x.com/kedytcom/status/2071977020976681001"},
+{"source":"@ridark_eth on X","claim":"Pieter Levels: 70+ products launched, winners compound, simple tech (PHP), ~95% margins, $250K+/month","url":"https://x.com/ridark_eth/status/2066656401423028409"},
+{"source":"@polsia on X","claim":"70% of micro-SaaS stay under $1K MRR. Survivorship bias is real.","url":"https://x.com/polsia/status/2076361981758677372"}
+],
+"realistic_range":"$0-1k MRR (majority, 70%+), $5k-50k MRR (successful niche hits), $50k-250k+/mo (portfolio approach, multiple products)",
+"note":"Portfolio strategy (many small tools) > one big bet. AI coding tools drastically reduce build time. B2B niche problems convert better than B2C. 70% fail under $1k MRR — low starting cost but high persistence bar. Ship fast, validate with paying users immediately."
+}
+],"source_tool":"x_search","confidence":"medium-high — self-reported earnings on X, no audited financials","scan_note":"All earnings are self-reported by creators/founders. Survivorship bias applies. Discarded: zero-effort claims, 'get rich quick' promises, guaranteed monetization services, unrealistic 90-day targets."}

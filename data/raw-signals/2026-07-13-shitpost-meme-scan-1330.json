@@ -1,0 +1,158 @@
+{
+  "scan_type": "shitpost-meme-format",
+  "scan_subtype": "shitpost-and-meme-format-scan",
+  "timestamp_utc": "2026-07-13T11:30:00Z",
+  "scan_date": "2026-07-13",
+  "source": "x_search (2 queries succeeded, 1 timed out, 1 rate-limited)",
+  "tavily_status": "rate_limit_exceeded",
+  "note": "Complementary scan to 08:30 UTC scan. Focus on meta-meme structures, subscription fatigue crossover, doomscrolling humor, and emerging character-based formats. Deduped against earlier scan patterns.",
+  "patterns": [
+    {
+      "id": "p1-meta-meme-declaration",
+      "text_structure": "\"New meme format just dropped\" + any random image/video",
+      "visual_structure": "Single image or short clip — can be anything (animals arguing, chaotic footage, absurd screenshot). The image quality doesn't matter; the declaration IS the format.",
+      "emotion": "Amused urgency, insider-knowledge flex, FOMO",
+      "target_identity": "Chronically online meme consumers, shitpost communities",
+      "why_shared": "Meta-humor + scarcity signaling. Sharing = 'I saw this first.' The declarer gets clout, the image is almost irrelevant. Works because it's self-fulfilling: declaring something a format makes people USE it as one.",
+      "transformation_angle": "SATYAXBT can adapt: 'New meme format just dropped' + screenshot of an AI tool's pricing page (implying the price itself is the joke). Or: 'New meme format just dropped' + a ChatGPT conversation where the AI gives a hilariously wrong answer. The format is infinitely reusable — just swap the image.",
+      "footage_keywords": "absurd AI screenshot, funny ChatGPT error, chaotic desktop screenshot, animals arguing"
+    },
+    {
+      "id": "p2-creature-character-meme",
+      "text_structure": "\"What the hell is a [creature name]? I need one.\" or pure absurdist naming",
+      "visual_structure": "Newly discovered or invented character/mascot — often a real animal photo, AI-generated creature, or edited image. The character has no backstory and that's the point.",
+      "emotion": "Bewilderment → demand. 'I don't understand this but I want it.'",
+      "target_identity": "Meme-literate Gen Z, TikTok communities, niche Discord groups",
+      "why_shared": "Absurdist creatures are low-commitment, high-reward. No context needed. The confusion IS the engagement. People ask questions in comments = algorithm boost.",
+      "transformation_angle": "SATYAXBT can create an 'AI tool mascot' — a weird creature representing the chaos of the AI tool landscape. Or take an existing meme creature and give it a crypto/AI spin. E.g., 'Cashcat but it's your API bill arriving.' Character memes are sticky because people anthropomorphize.",
+      "footage_keywords": "funny animal photo, AI-generated creature, weird pet video, edited mascot"
+    },
+    {
+      "id": "p3-creepy-cursed-meme-surge",
+      "text_structure": "\"The [X] meme of 2026\" — cursed/creepy variant of something familiar",
+      "visual_structure": "Distorted, uncanny, or unsettling version of a known character or image. Often low-res, dark, or poorly edited — the cursed quality IS the aesthetic.",
+      "emotion": "Unsettling amusement. The 'I can't look away' effect.",
+      "target_identity": "Dark humor communities, horror-meme crossover fans",
+      "why_shared": "Cursed images break the scroll pattern. They're visually distinct from everything else on the feed. The uncanny valley creates visceral reaction = shares.",
+      "transformation_angle": "Cursed version of a familiar AI interface — distorted ChatGPT logo, uncanny AI-generated human face, or a 'haunted' screenshot of code errors. 'The ChatGPT hallucination meme of 2026' format. SATYAXBT can use this for AI failure content.",
+      "footage_keywords": "cursed image, distorted logo, uncanny valley face, glitch art, dark AI generated"
+    },
+    {
+      "id": "p4-reject-the-template-meta",
+      "text_structure": "\"I won't be using [viral template] anymore\" — after originally using it. Or \"I refuse to participate in this meme\"",
+      "visual_structure": "Often the original viral image + added commentary text. Sometimes a screenshot of their own previous post using the template.",
+      "emotion": "Self-aware cringe, performative withdrawal, meta-humor",
+      "target_identity": "Internet culture participants, meme makers, content creators",
+      "why_shared": "It's the meme about the meme. Meta-withdrawal is its own format. People share it because it acknowledges the absurdity of meme cycles while being part of the cycle.",
+      "transformation_angle": "SATYAXBT can do: 'I refuse to make another \"POV: ChatGPT did X\" post' — while making that exact post. Or: 'I'm done covering every new AI tool launch' — screenshot of a thread covering 5 new AI tools. The contradiction IS the joke. Works well for creator brands because it shows self-awareness.",
+      "footage_keywords": "screenshot of previous post, tired person holding phone, dramatic refusal gesture"
+    },
+    {
+      "id": "p5-subscription-fatigue-stack",
+      "text_structure": "\"Everything is $9.99/mo now\" + list of subscriptions or bank screenshot showing auto-renewals",
+      "visual_structure": "Screenshot of bank app / subscription list / spreadsheet of monthly charges. Or: scrolling list of services with prices overlaid.",
+      "emotion": "Resigned exhaustion, shared pain, dark financial humor",
+      "target_identity": "Millennials/Gen Z paying for SaaS tools, streaming, AI services, productivity apps",
+      "why_shared": "Universal financial pain point. Everyone has a subscription list they're afraid to look at. The shared suffering creates bonding. Also: commentary on late-stage capitalism resonates across demographics.",
+      "transformation_angle": "SATYAXBT can create: 'My AI subscription stack in 2026' — listing ChatGPT Plus, Claude Pro, Midjourney, API costs, Cursor, etc. with total. Or: 'POV: you cancel Netflix but still pay for 6 AI tools.' The Indonesian angle: compare to local subscriptions (GoPay Plus, etc.) for relatability.",
+      "footage_keywords": "bank app screenshot, subscription list, spreadsheet of monthly costs, person looking at phone with dread"
+    },
+    {
+      "id": "p6-doomscroll-loop-joke",
+      "text_structure": "Notification/popup while doomscrolling — \"Your subscriptions are due\" + you keep scrolling",
+      "visual_structure": "Phone screen with notification overlay + continued scrolling behavior. Or: screen recording of scroll with alerts popping up.",
+      "emotion": "Ironic self-awareness. 'I know I should stop but I won't.' The joke is the compulsion itself.",
+      "target_identity": "Chronically online people, phone addicts, anyone with screen time guilt",
+      "why_shared": "Meta-awareness of doomscrolling behavior. People share because they see themselves. The notification is the punchline — it's real, it's ignored, it's everyone.",
+      "transformation_angle": "SATYAXBT: Screen recording of scrolling X feed. Notification pops up: 'Your ChatGPT Plus subscription renews tomorrow — $20.' Keep scrolling. Next notification: 'Your screen time today: 6h 42m.' Keep scrolling. The format is: real phone behavior + ironic interruptions. Very low production cost.",
+      "footage_keywords": "phone screen recording, notification popup, doomscroll footage, screen time alert"
+    },
+    {
+      "id": "p7-anti-work-crossover-stack",
+      "text_structure": "Anti-work quote + subscription fatigue + resignation = triple-layer coping meme",
+      "visual_structure": "Text overlay on defeated-looking person, or Wojak/meme character surrounded by subscription logos and job rejection emails.",
+      "emotion": "Exhausted solidarity. 'We're all in this hellscape together.' Dark communal humor.",
+      "target_identity": "Remote workers, gig workers, anyone tired of hustle culture + monthly bills",
+      "why_shared": "Layered humor hits harder. Each layer (anti-work + subscription + fatigue) is relatable alone; together they create a perfect storm of 'this is fine' energy.",
+      "transformation_angle": "SATYAXBT: Meme showing someone who quit their job to 'do AI content full-time' — but their subscription stack (Canva, ChatGPT, Midjourney, hosting, domains) costs more than their old salary. The anti-work dream vs. SaaS reality. Very sharable for the creator economy audience.",
+      "footage_keywords": "defeated person at desk, subscription logos pileup, empty wallet, stack of bills"
+    },
+    {
+      "id": "p8-escape-fantasy-meme",
+      "text_structure": "\"No Internet. No Gas. No AI Taking Your Job\" — ultimate anti-tech fantasy",
+      "visual_structure": "Peaceful nature footage, cabin in woods, off-grid living. Often with a 'return to monke' energy.",
+      "emotion": "Romantic escapism + irony. Everyone shares it but nobody actually does it.",
+      "target_identity": "Burnt-out tech workers, AI-anxious professionals, nature-loving introverts",
+      "why_shared": "The fantasy is aspirational even though it's impossible. Sharing = acknowledging the desire to escape. Ironic because they're sharing it ON the internet.",
+      "transformation_angle": "SATYAXBT: Film or find footage of a peaceful Indonesian rural scene (sawah, pantai, pedesaan). Caption: 'POV: you delete all AI tools and move to Jogja.' Then hard cut back to phone screen with 47 AI tabs open. The fantasy vs. reality contrast is the joke.",
+      "footage_keywords": "peaceful nature, cabin, rice field, beach, off-grid living, rural Indonesia"
+    }
+  ],
+  "ideas_for_satyaxbt": [
+    {
+      "idea_id": "i1",
+      "pattern_ref": "p1-meta-meme-declaration",
+      "title": "\"New meme format just dropped\" + AI pricing page",
+      "description": "Screenshot an expensive AI tool pricing page (e.g., $200/mo enterprise tier). Add: 'New meme format just dropped.' The price IS the joke. The format is infinitely reusable for any absurd thing.",
+      "platform": "X, Threads",
+      "format": "Image post",
+      "effort": "Very low — screenshot + text"
+    },
+    {
+      "idea_id": "i2",
+      "pattern_ref": "p5-subscription-fatigue-stack",
+      "title": "\"My AI subscription stack 2026\" — honest breakdown",
+      "description": "Create a visual/spreadsheet showing every AI tool subscription with monthly cost. ChatGPT Plus, Claude, Midjourney, Cursor, API costs, hosting. Show the total. Caption: 'I saved money by canceling Netflix.' Self-deprecating, relatable, highly shareable.",
+      "platform": "X, Instagram carousel",
+      "format": "Carousel or single image with breakdown",
+      "effort": "Low — just compile real costs"
+    },
+    {
+      "idea_id": "i3",
+      "pattern_ref": "p6-doomscroll-loop-joke",
+      "title": "\"Notifications while doomscrolling\" format",
+      "description": "Screen record yourself scrolling X/TikTok. Overlay fake or real notifications: 'ChatGPT Plus renews in 2 days — $20', 'Screen time today: 7 hours', 'Your API usage: $47.23'. Keep scrolling past each one. The format: scroll + ignored warnings = universal joke.",
+      "platform": "TikTok, X",
+      "format": "Screen recording with text overlay (15-30 sec)",
+      "effort": "Low — phone screen recording + text"
+    },
+    {
+      "idea_id": "i4",
+      "pattern_ref": "p7-anti-work-crossover-stack",
+      "title": "\"Quit job for AI content\" vs. subscription reality",
+      "description": "Meme: Person quits 9-5 to 'go full-time AI creator.' Shows their actual monthly costs: Canva Pro + ChatGPT + Claude + Midjourney + domain + hosting + API = more than old salary. Caption: 'The AI freedom dream.' Self-aware creator-economy humor.",
+      "platform": "X, Instagram",
+      "format": "Carousel (4 slides) or single meme image",
+      "effort": "Low-Medium — needs cost compilation + meme layout"
+    },
+    {
+      "idea_id": "i5",
+      "pattern_ref": "p8-escape-fantasy-meme",
+      "title": "\"Move to Jogja\" escape fantasy + hard cut back to reality",
+      "description": "Start with peaceful rural Indonesian footage (sawah, sunset, quiet warung). Caption: 'POV: you delete all AI tools and move to Jogja.' Hard cut to: phone screen with 47 AI tabs, Slack notifications, Discord pings. The cut is the punchline.",
+      "platform": "TikTok, Reels",
+      "format": "Short video (20-30 sec)",
+      "effort": "Medium — needs nature footage + screen recording"
+    },
+    {
+      "idea_id": "i6",
+      "pattern_ref": "p4-reject-the-template-meta",
+      "title": "\"I'm done making AI tool review posts\" — posted as an AI tool review",
+      "description": "Tweet: 'I'm done reviewing every new AI tool. It's exhausting and pointless.' Thread continues with: 'Anyway, here are 5 new AI tools this week that are actually worth your time.' The contradiction IS the joke. Shows self-awareness while doing the thing.",
+      "platform": "X",
+      "format": "Tweet thread",
+      "effort": "Very low — just writing"
+    }
+  ],
+  "meta_observations": {
+    "dominant_theme": "Meta-humor is king right now. The format is the content — not the image. 'New meme format just dropped' proves that DECLARING something viral is more powerful than actually being viral.",
+    "emotional_core": "Exhaustion + resignation. Anti-work, subscription fatigue, doomscrolling — all pointing to a generation that knows the system is broken but keeps scrolling anyway. The humor is coping, not rebellion.",
+    "platform_pattern": "X is driving format discovery. TikTok adapts formats into video. Instagram carousels capture the screenshot-conversation aesthetic. The pipeline: X declares → TikTok adapts → Instagram repackages.",
+    "transformation_leverage": "SATYAXBT's strongest angle is the intersection of AI fatigue + subscription costs + creator economy reality. The audience LIVES this daily. Authentic, specific, local (Indonesian context) = differentiation.",
+    "risk_flag": "Anti-work content can alienate brands. Frame as humor/satire, not advocacy. Self-deprecation is safer than criticism."
+  },
+  "dedup_check": {
+    "vs_earlier_scan": "8 patterns in this scan. 0 overlap with earlier 08:30 scan patterns (p1-p8). Earlier scan covered: wake-up-babe reaction, POV reaction, carousel starter-pack, serious/absurd caption, cheerful/depressing caption, silent reaction sequence, carousel-reaction trend, online identity. This scan covers: meta-meme declaration, creature-character, cursed/creepy surge, reject-the-template meta, subscription stack, doomscroll loop, anti-work crossover, escape fantasy.",
+    "status": "CLEAN — no duplication"
+  }
+}
